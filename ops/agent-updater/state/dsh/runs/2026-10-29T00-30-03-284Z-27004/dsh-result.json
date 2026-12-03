@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "profile": "desktop",
+  "mode": "apply",
+  "startedAt": "2026-10-29T00:30:12.083Z",
+  "finishedAt": "2026-10-29T00:36:33.688Z",
+  "outcome": "needs-attention",
+  "pendingRestart": false,
+  "plugins": [
+    {
+      "name": "@liustack/modsearch",
+      "source": "5.10.10",
+      "before": "5.10.10",
+      "status": "updated",
+      "target": "5.10.11",
+      "restoreSpec": "@liustack/modsearch@5.10.10",
+      "exitCode": 0,
+      "after": "5.10.11",
+      "finishedAt": "2026-10-29T00:30:55.360Z"
+    },
+    {
+      "name": "@michengai/dsh-agency-agents",
+      "source": "1.2.18",
+      "before": "1.2.18",
+      "status": "unchanged",
+      "target": "1.2.18",
+      "finishedAt": "2026-10-29T00:30:57.023Z"
+    },
+    {
+      "name": "@michengai/dsh-automation",
+      "source": "1.0.12",
+      "before": "1.0.12",
+      "status": "updated",
+      "target": "1.0.13",
+      "restoreSpec": "@michengai/dsh-automation@1.0.12",
+      "exitCode": 0,
+      "after": "1.0.13",
+      "finishedAt": "2026-10-29T00:31:29.442Z"
+    },
+    {
+      "name": "@michengai/dsh-btw",
+      "source": "1.1.1",
+      "before": "1.1.1",
+      "status": "unchanged",
+      "target": "1.1.1",
+      "finishedAt": "2026-10-29T00:31:30.604Z"
+    },
+    {
+      "name": "@michengai/dsh-code-review",
+      "source": "1.0.4",
+      "before": "1.0.4",
+      "status": "unchanged",
+      "target": "1.0.4",
+      "finishedAt": "2026-10-29T00:31:31.784Z"
+    },
+    {
+      "name": "@michengai/dsh-im-connect",
+      "source": "1.0.19",
+      "before": "1.0.19",
+      "status": "unchanged",
+      "target": "1.0.19",
+      "finishedAt": "2026-10-29T00:31:33.006Z"
+    },
+    {
+      "name": "@michengai/dsh-pua",
+      "source": "1.0.3",
+      "before": "1.0.3",
+      "status": "updated",
+      "target": "1.0.5",
+      "restoreSpec": "@michengai/dsh-pua@1.0.3",
+      "exitCode": 0,
+      "after": "1.0.5",
+      "finishedAt": "2026-10-29T00:32:07.554Z"
+    },
+    {
+      "name": "@michengai/dsh-simplify",
+      "source": "1.0.5",
+      "before": "1.0.5",
+      "status": "unchanged",
+      "target": "1.0.5",
+      "finishedAt": "2026-10-29T00:32:08.781Z"
+    },
+    {
+      "name": "@michengai/dsh-skills-manager",
+      "source": "1.2.20",
+      "before": "1.2.20",
+      "status": "updated",
+      "target": "1.2.21",
+      "restoreSpec": "@michengai/dsh-skills-manager@1.2.20",
+      "exitCode": 0,
+      "after": "1.2.21",
+      "finishedAt": "2026-10-29T00:33:07.722Z"
+    },
+    {
+      "name": "@openviking/dsh-memory-plugin",
+      "source": "0.5.30",
+      "before": "0.5.30",
+      "status": "updated",
+      "target": "0.5.31",
+      "restoreSpec": "@openviking/dsh-memory-plugin@0.5.30",
+      "exitCode": 0,
+      "after": "0.5.31",
+      "finishedAt": "2026-10-29T00:33:24.013Z"
+    },
+    {
+      "name": "@tt-a1i/archify-dsh",
+      "source": "1.0.0",
+      "before": "1.0.0",
+      "status": "unchanged",
+      "target": "1.0.0",
+      "finishedAt": "2026-10-29T00:33:25.690Z"
+    },
+    {
+      "name": "@wxg-prc-cpg/browser-skill-dsh-plugin",
+      "source": "0.3.3",
+      "before": "0.3.3",
+      "status": "unchanged",
+      "target": "0.3.3",
+      "finishedAt": "2026-10-29T00:33:26.527Z"
+    },
+    {
+      "name": "billion-context",
+      "source": "0.1.208",
+      "before": "0.1.208",
+      "status": "failed",
+      "target": "0.1.209",
+      "restoreSpec": "billion-context@0.1.208",
+      "exitCode": 1,
+      "after": "0.1.208",
+      "reason": "Package operation timed out; inspect state before retry",
+      "outputTail": "? Verifying lockfile against supply-chain policies (357 entries)...\nProgress: resolved 0, reused 1, downloaded 0, added 0\nProgress: resolved 20, reused 2, downloaded 0, added 0\n[WARN] Request took 12643ms: https://mirrors.cloud.tencent.com/npm/billion-context\nProgress: resolved 21, reused 2, downloaded 0, added 0\n[WARN] Request took 13450ms: https://mirrors.cloud.tencent.com/npm/@jimp%2Fplugin-color\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  billion-context@0.1.209\nPackages: +1\n+\n[WARN] Request took 12789ms: https://mirrors.cloud.tencent.com/npm/@types%2Fnode\n✓ Lockfile passes supply-chain policies (357 entries in 13.9s)\nProgress: resolved 357, reused 2, downloaded 0, added 0\n",
+      "finishedAt": "2026-10-29T00:36:05.028Z"
+    }
+  ],
+  "desktopRunning": true,
+  "lifecycle": {
+    "initial": {
+      "visibleWindows": 1,
+      "hostPids": [
+        26436
+      ],
+      "ready": true,
+      "running": true,
+      "listeningPorts": [
+        59583,
+        59582,
+        59579,
+        9230,
+        8326
+      ],
+      "hidden": false,
+      "action": "status",
+      "pids": [
+        23336
+      ]
+    },
+    "stoppingAt": "2026-10-29T00:30:17.920Z",
+    "stop": {
+      "action": "stop",
+      "processes": [
+        {
+          "pid": 23336,
+          "forced": false,
+          "gracefulResult": 0
+        }
+      ],
+      "stopped": true
+    },
+    "restart": {
+      "ready": true,
+      "hidden": true,
+      "hostPids": [
+        5772
+      ],
+      "listeningPorts": [
+        57159,
+        57158,
+        57155,
+        9230,
+        8326
+      ],
+      "running": true,
+      "action": "start",
+      "pids": [
+        25456
+      ],
+      "visibleWindows": 0
+    },
+    "restartedAt": "2026-10-29T00:36:33.688Z"
+  }
+}

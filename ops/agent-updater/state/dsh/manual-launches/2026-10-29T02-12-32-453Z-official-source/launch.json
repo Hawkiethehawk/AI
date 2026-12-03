@@ -1,0 +1,7 @@
+{
+  "pid": 12648,
+  "startedAt": "2026-10-29T02:12:55.2240966Z",
+  "hidden": true,
+  "purpose": "DSH official source upgrade and repair",
+  "sourceMigration": "E:\\LLM-Sandbox\\Codex\\ops\\agent-updater\\state\\dsh\\manual-launches\\2026-10-29T02-12-32-453Z-official-source\\source-migration.json"
+}

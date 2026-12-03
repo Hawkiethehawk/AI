@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "runId": "2026-12-01T07-57-44-966Z-19404",
+  "host": "local",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "mode": "check-only",
+  "startedAt": "2026-12-01T07:57:45.012Z",
+  "finishedAt": "2026-12-01T07:58:05.961Z",
+  "outcome": "success",
+  "components": [
+    {
+      "id": "codex",
+      "startedAt": "2026-12-01T07:57:45.017Z",
+      "status": "verified",
+      "before": "0.172.0",
+      "finishedAt": "2026-12-01T07:57:45.410Z"
+    },
+    {
+      "id": "omp",
+      "startedAt": "2026-12-01T07:57:45.414Z",
+      "status": "verified",
+      "before": "19.4.0",
+      "finishedAt": "2026-12-01T07:57:46.084Z"
+    },
+    {
+      "id": "bili",
+      "startedAt": "2026-12-01T07:57:46.092Z",
+      "status": "verified",
+      "before": "0.1.218",
+      "finishedAt": "2026-12-01T07:57:46.293Z"
+    },
+    {
+      "id": "agy",
+      "startedAt": "2026-12-01T07:57:46.297Z",
+      "status": "verified",
+      "before": "1.5.18",
+      "finishedAt": "2026-12-01T07:57:46.718Z"
+    },
+    {
+      "id": "magpie",
+      "startedAt": "2026-12-01T07:57:46.721Z",
+      "status": "verified",
+      "before": "0.1.4938",
+      "finishedAt": "2026-12-01T07:58:01.307Z"
+    },
+    {
+      "id": "agy-fast",
+      "startedAt": "2026-12-01T07:58:01.312Z",
+      "status": "verified",
+      "before": "0.3.4",
+      "finishedAt": "2026-12-01T07:58:01.574Z"
+    },
+    {
+      "id": "agy-powertools",
+      "startedAt": "2026-12-01T07:58:01.580Z",
+      "status": "verified",
+      "before": "2.19.4",
+      "finishedAt": "2026-12-01T07:58:01.867Z"
+    },
+    {
+      "id": "agy-marketplace-plugins",
+      "startedAt": "2026-12-01T07:58:01.874Z",
+      "status": "verified",
+      "before": "0.7.0-af311cf2",
+      "finishedAt": "2026-12-01T07:58:02.643Z"
+    },
+    {
+      "id": "android-cli",
+      "startedAt": "2026-12-01T07:58:02.647Z",
+      "status": "verified",
+      "before": "1.1.16919734",
+      "finishedAt": "2026-12-01T07:58:04.996Z"
+    },
+    {
+      "id": "chrome-devtools-mcp",
+      "startedAt": "2026-12-01T07:58:05.001Z",
+      "status": "verified",
+      "before": "1.14.0",
+      "finishedAt": "2026-12-01T07:58:05.218Z"
+    },
+    {
+      "id": "coderabbit-cli",
+      "startedAt": "2026-12-01T07:58:05.228Z",
+      "status": "verified",
+      "before": "0.9.7",
+      "finishedAt": "2026-12-01T07:58:05.953Z"
+    }
+  ]
+}

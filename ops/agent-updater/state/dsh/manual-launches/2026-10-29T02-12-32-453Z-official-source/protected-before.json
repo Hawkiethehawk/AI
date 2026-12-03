@@ -1,0 +1,24 @@
+[
+  {
+    "name": "dsh-report-discipline",
+    "spec": "workspace:*",
+    "directory": "C:\\Users\\cy\\.dsh\\profiles\\desktop\\plugins\\dsh-report-discipline",
+    "files": {
+      "cordis.patch.yml": "c043e64c66ad79830c64d98adb1624a38668221dc1b95d5d85a770fd0c73588e",
+      "lib/index.js": "67011a0a99a476fcc4aaa93bd46920a4cb61a574cff2d489121d7183ff70b7c0",
+      "package.json": "468002306f5588d148952fd15e8fa4d3bf61448ef92c51160a14cfc00078cd4c",
+      "README.md": "71f0e4445a85f60cbba085194a66bc3b2c21785a6e8abcc269c7f8dc4f6ff29b",
+      "test/report-discipline.test.mjs": "f3fca71d934d48855f5a397ed9e101029efd66125b5a5fdac930060544fe2763"
+    }
+  },
+  {
+    "name": "dsh-utools-mcp",
+    "spec": "workspace:*",
+    "directory": "C:\\Users\\cy\\.dsh\\profiles\\desktop\\plugins\\dsh-utools-mcp",
+    "files": {
+      "cordis.patch.yml": "d61b7015be04d5f0d76e84766a14bfc98f244ea10431e317058a129eababa032",
+      "package.json": "24017d69095c53b25c472932df7023df180a20f6377fd6ab01031e0da37e84b4",
+      "README.md": "9bcfe36f50fe6219af0cf4d1878b5dcf004970e356181f4972b54544b7fd1ea8"
+    }
+  }
+]

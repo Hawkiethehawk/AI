@@ -1,0 +1,10 @@
+{
+  "date": "2026-10-12",
+  "sourceCommit": "7891d65e82ea2967dfa1a02a78b07c66231744dd",
+  "sourcePackageVersion": "0.1.194",
+  "npmAuditExitCode": 1,
+  "auditCommand": "npm audit --json --package-lock-only --ignore-scripts --registry=https://registry.npmjs.org",
+  "node": "v24.17.0",
+  "npm": "12.2.0",
+  "scope": "Source-lock audit; bundle sourcemap comparison; controlled local undici reproduction. No live model requests or real credentials."
+}

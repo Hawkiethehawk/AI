@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "runId": "2026-11-16T00-30-02-828Z-40916",
+  "host": "local",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-11-16",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-11-16T00:30:02.914Z",
+  "finishedAt": "2026-11-16T00:33:06.650Z",
+  "outcome": "success",
+  "components": [
+    {
+      "id": "codex",
+      "startedAt": "2026-11-16T00:30:06.852Z",
+      "status": "unchanged",
+      "before": "0.169.0",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.169.0",
+      "finishedAt": "2026-11-16T00:30:32.559Z"
+    },
+    {
+      "id": "omp",
+      "startedAt": "2026-11-16T00:30:32.563Z",
+      "status": "unchanged",
+      "before": "18.20.2",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "18.20.2",
+      "finishedAt": "2026-11-16T00:30:43.371Z"
+    },
+    {
+      "id": "bili",
+      "startedAt": "2026-11-16T00:30:43.376Z",
+      "status": "updated",
+      "before": "0.1.214",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.1.215",
+      "finishedAt": "2026-11-16T00:33:06.630Z"
+    }
+  ],
+  "notification": {
+    "status": "failed",
+    "reason": "Unified reporting SSH failed (exit 1): Unexpected end of JSON input\n"
+  }
+}

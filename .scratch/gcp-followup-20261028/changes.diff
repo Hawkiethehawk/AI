@@ -1,0 +1,260 @@
+--- before/main.py
++++ after/main.py
+@@ -276,4 +276,5 @@
+ from .utils._session_guard import emit_plugin_metadata as _emit_fingerprint
+ from .utils.content_filter import ContentFilterManager  # 🆕 v1.2.0: AI回复内容过滤器
++from .utils.followup_manager import FollowupWindowManager
+ from .private_chat import PrivateChatMain  # 🆕 私信功能主处理模块
+ 
+@@ -1367,4 +1368,16 @@
+         _GWW_MAX_EXTRA_HARD_LIMIT = 20
+         _GWW_MAX_USERS_HARD_LIMIT = 20
++
++        self.followup_manager = FollowupWindowManager(
++            enabled=config.get("enable_followup_window", False),
++            window_seconds=config.get("followup_window_seconds", 120),
++            max_turns=config.get("followup_max_turns", 3),
++        )
++        logger.info(
++            "[续聊窗口] %s，窗口=%s秒，每人最多续聊%s轮",
++            "已启用" if self.followup_manager.enabled else "未启用",
++            self.followup_manager.window_seconds,
++            self.followup_manager.max_turns,
++        )
+ 
+         self.enable_group_wait_window = config.get("enable_group_wait_window", False)
+@@ -4255,4 +4268,5 @@
+             # 【🆕】检测是否应该忽略@全体成员消息
+             if self._should_ignore_at_all(event):
++                self.followup_manager.close_event(event)
+                 # 消息包含@全体成员，根据配置忽略处理
+                 # 不阻止消息传播，其他插件仍可处理此消息
+@@ -4279,4 +4293,5 @@
+             # 【v1.0.9新增】检测是否应该忽略@他人的消息
+             if self._should_ignore_at_others(event):
++                self.followup_manager.close_event(event)
+                 # 消息中@了其他人（根据配置的模式），本插件跳过处理
+                 # 不阻止消息传播，其他插件仍可处理此消息
+@@ -4300,4 +4315,5 @@
+             logger.error(f"处理群消息时发生错误: {e}", exc_info=True)
+         finally:
++            self.followup_manager.release(getattr(event, "_gcp_followup_context", {}))
+             # 🔧 安全网：确保 processing_sessions 条目不会泄漏
+             # 当 after_message_sent 未被框架调用时（如 on_decorating_result 清空了 result，
+@@ -5007,4 +5023,6 @@
+                 logger.warning("【会话重置】清理等待窗口失败", exc_info=True)
+ 
++            self.followup_manager.clear_session(event)
++
+             # —— 清理主动对话处理中标记 ——
+             try:
+@@ -5245,4 +5263,5 @@
+                 logger.warning("【插件重置】清空冷却状态失败", exc_info=True)
+             try:
++                self.followup_manager.clear()
+                 # 等待窗口（key 为 (chat_id, user_id) 元组）
+                 window_count = len(self._group_wait_windows)
+@@ -5451,4 +5470,14 @@
+             True=继续处理, False=丢弃消息
+         """
++        followup = getattr(event, "_gcp_followup_context", {})
++        if followup.get("blocked"):
++            return False
++        if followup.get("token"):
++            if self.followup_manager.is_active(followup):
++                logger.info("[续聊窗口] 同一用户候选消息跳过随机概率，进入续聊语义判断")
++                return True
++            self.followup_manager.release(followup)
++            event._gcp_followup_context = {}
++
+         # 🆕 v1.2.0: 拟人增强模式 - 动态消息阈值检查
+         if self.humanize_mode_enabled:
+@@ -6234,4 +6263,7 @@
+ 
+         # 🆕 v1.2.0: 检查是否为主动对话后的回复（在临时提升期内）
++        followup = getattr(event, "_gcp_followup_context", {})
++        if followup.get("token") and not self.followup_manager.is_active(followup):
++            return False
+         is_proactive_reply = False
+         if self.proactive_enabled:
+@@ -6329,5 +6361,5 @@
+         # 🆕 v1.2.0: 拟人增强模式 - 静默模式检查
+         chat_key = ProbabilityManager.get_chat_key(platform_name, is_private, chat_id)
+-        if should_do_ai_decision and self.humanize_mode_enabled:
++        if should_do_ai_decision and self.humanize_mode_enabled and not followup.get("token"):
+             try:
+                 # 检查是否应该跳过AI决策（静默模式）
+@@ -6493,5 +6525,9 @@
+             # 🆕 v1.2.1: 获取回复密度提示文本
+             reply_density_hint = ""
+-            if self.enable_reply_density_limit and self.reply_density_ai_hint:
++            if (
++                self.enable_reply_density_limit
++                and self.reply_density_ai_hint
++                and not followup.get("token")
++            ):
+                 try:
+                     density_chat_key = ProbabilityManager.get_chat_key(
+@@ -6536,5 +6572,17 @@
+                 include_persona=self.decision_ai_include_persona,
+                 configured_persona_name=self.decision_ai_persona_name,
+-            )
++                followup_context=followup if followup.get("token") else None,
++            )
++            if followup.get("token"):
++                if not should_reply:
++                    self.followup_manager.reject(
++                        followup, error=bool(getattr(event, "_decision_ai_error", False))
++                    )
++                logger.info(
++                    "[续聊窗口] 语义判断=%s，本次为第%s/%s轮候选",
++                    "继续" if should_reply else "不续接",
++                    followup["turn"],
++                    followup["max_turns"],
++                )
+             # 🐛 修复：不要在这里删除缓存！
+             # pre_decision 模式下，缓存的上下文（已植入记忆）需要在生成回复时使用
+@@ -8221,5 +8269,8 @@
+ 
+         # 🆕 v1.2.1: 记录回复到密度管理器
+-        if self.enable_reply_density_limit:
++        if (
++            self.enable_reply_density_limit
++            and not getattr(event, "_gcp_followup_context", {}).get("token")
++        ):
+             try:
+                 density_chat_key = ProbabilityManager.get_chat_key(
+@@ -9548,4 +9599,12 @@
+         mention_info = await self._check_mention_others(event)
+ 
++        event._gcp_followup_direct = bool(is_at_message or has_trigger_keyword)
++        event._gcp_followup_context = self.followup_manager.prepare(
++            event,
++            self._get_processing_id(event),
++            forced=event._gcp_followup_direct,
++            has_at_others=bool(mention_info and mention_info.get("has_at_others")),
++        )
++
+         # 🆕 v1.2.0: 群聊等待窗口拦截
+         # 如果该用户在本群有活跃的等待窗口，根据消息类型和对应的窗口行为模式决定：
+@@ -10536,4 +10595,9 @@
+                         logger.warning(f"[对话疲劳] 重置连续对话轮次失败: {e}")
+ 
++        followup = getattr(event, "_gcp_followup_context", {})
++        if followup.get("token") and not self.followup_manager.is_active(followup):
++            event.call_llm = True
++            return
++
+         # 步骤10-15: 生成并发送回复
+         # 注意：current_message_cache 已在AI决策判断之前提取
+@@ -11421,4 +11485,29 @@
+             logger.error(f"[装饰阶段] 去重处理失败: {e}", exc_info=True)
+ 
++    def _record_followup_after_sent(self, event, bot_text):
++        """仅从实际发送后的钩子记录；分段或多工具回合最多记一次。"""
++        if getattr(event, "_gcp_followup_sent_recorded", False):
++            return
++        message_id = self._get_processing_id(event)
++        if message_id in getattr(self, "_ai_error_message_ids", set()):
++            return
++        if message_id in self._duplicate_blocked_messages:
++            return
++        if not isinstance(bot_text, str) or not bot_text.strip():
++            return
++        try:
++            self.followup_manager.record_sent(
++                event,
++                MessageCleaner.extract_raw_message_from_event(
++                    event, self_id=str(event.get_self_id())
++                ) or event.get_message_str() or "",
++                bot_text,
++                candidate=getattr(event, "_gcp_followup_context", {}),
++                forced=getattr(event, "_gcp_followup_direct", False),
++            )
++            event._gcp_followup_sent_recorded = True
++        except Exception as exc:
++            logger.warning("[续聊窗口] 记录已发送回复失败: %s", type(exc).__name__)
++
+     @filter.after_message_sent()
+     async def after_message_sent(self, event: AstrMessageEvent):
+@@ -11446,4 +11535,6 @@
+                 if message_id not in self.processing_sessions:
+                     return  # 不是本插件触发的回复，忽略
++
++                event._gcp_followup_delivered = True
+ 
+                 # 注册会话 owner，避免主动对话 / idle_flush 与当前回复链路打架
+@@ -12029,4 +12120,9 @@
+                 )
+ 
++            if bot_to_save and not ai_error_flag:
++                self._record_followup_after_sent(
++                    event, displayed_bot_reply_text or original_bot_reply_text or bot_to_save
++                )
++
+             success = await ContextManager.save_to_official_conversation_with_cache(
+                 event,
+@@ -12670,4 +12766,7 @@
+             if not original_bot_reply_text.strip():
+                 return
++
++            if getattr(event, "_gcp_followup_delivered", False):
++                self._record_followup_after_sent(event, original_bot_reply_text)
+ 
+             logger.info(
+--- before/utils/decision_ai.py
++++ after/utils/decision_ai.py
+@@ -21,4 +21,5 @@
+ from .ai_error_formatter import format_ai_error
+ from ._session_guard import sample_guard
++from .followup_manager import FOLLOWUP_DECISION_PROMPT, build_followup_decision_prompt
+ 
+ # 详细日志开关（与 main.py 同款方式：单独用 if 控制）
+@@ -523,4 +524,5 @@
+         include_persona: bool = True,
+         configured_persona_name: str = "",
++        followup_context: Dict[str, Any] = None,
+     ) -> bool:
+         """
+@@ -884,4 +886,16 @@
+                     )
+ 
++            if followup_context:
++                combined_system_prompt = FOLLOWUP_DECISION_PROMPT
++                if enable_reasoning and reasoning_start_marker and reasoning_end_marker:
++                    combined_system_prompt += DecisionAI._build_reasoning_protocol(
++                        reasoning_start_marker,
++                        reasoning_end_marker,
++                        allowed_answers=["yes", "no"],
++                    )
++                dynamic_prompt = build_followup_decision_prompt(
++                    followup_context, formatted_message, original_message_text
++                )
++
+             logger.info(
+                 f"正在调用决策AI判断是否回复（当前发送者：{sender_name or '未知'}，ID:{sender_id}）..."
+--- before/_conf_schema.json
++++ after/_conf_schema.json
+@@ -1911,4 +1911,22 @@
+         "default": "--- 群聊等待窗口配置区 ---"
+     },
++    "enable_followup_window": {
++        "description": "启用按用户续聊窗口",
++        "type": "bool",
++        "hint": "本地增强：机器人实际回复后，同群同用户的后续消息跳过随机概率，以语义判断是否承接上一轮。明确转向他人或结束对话时关闭窗口；不改变其他成员的插话概率。",
++        "default": false
++    },
++    "followup_window_seconds": {
++        "description": "续聊窗口时长（秒）",
++        "type": "int",
++        "hint": "从初始回复实际发送起计算，续聊不会延长窗口。范围10-600秒，建议120秒。",
++        "default": 120
++    },
++    "followup_max_turns": {
++        "description": "每个窗口最多续聊轮数",
++        "type": "int",
++        "hint": "续聊使用独立轮次预算，仅实际发送成功时计数；达到上限恢复普通群聊规则。范围1-10，建议3轮。重新@机器人成功回复后建立新窗口。",
++        "default": 3
++    },
+     "enable_group_wait_window": {
+         "description": "🆕 启用群聊等待窗口",

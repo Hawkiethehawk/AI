@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "runId": "2026-11-28T00-30-03-156Z-39536",
+  "host": "local",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-11-28T00:30:03.193Z",
+  "finishedAt": "2026-11-28T00:32:20.772Z",
+  "outcome": "success",
+  "components": [
+    {
+      "id": "codex",
+      "startedAt": "2026-11-28T00:30:05.455Z",
+      "status": "unchanged",
+      "before": "0.172.0",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.172.0",
+      "finishedAt": "2026-11-28T00:30:21.046Z"
+    },
+    {
+      "id": "omp",
+      "startedAt": "2026-11-28T00:30:21.049Z",
+      "status": "unchanged",
+      "before": "19.2.1",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "19.2.1",
+      "finishedAt": "2026-11-28T00:30:37.440Z"
+    },
+    {
+      "id": "bili",
+      "startedAt": "2026-11-28T00:30:37.443Z",
+      "status": "unchanged",
+      "before": "0.1.216",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.1.216",
+      "finishedAt": "2026-11-28T00:32:20.770Z"
+    }
+  ],
+  "notification": {
+    "status": "accepted",
+    "topic": "agent-update",
+    "roundId": "2026-11-28-1",
+    "unified": {
+      "schema": 2,
+      "roundId": "2026-11-28-1",
+      "date": "2026-11-28",
+      "startedAt": "2026-11-28T00:30:00.576Z",
+      "deadline": "2026-11-28T01:00:00.576Z",
+      "finishedAt": "2026-11-28T00:32:22.268Z",
+      "closed": true,
+      "outcome": "needs-attention",
+      "groups": {
+        "local": {
+          "status": "completed",
+          "runId": "2026-11-28T00-30-03-156Z-39536",
+          "outcome": "success",
+          "finishedAt": "2026-11-28T00:32:20.772Z"
+        },
+        "vpshk": {
+          "status": "completed",
+          "runId": "2026-11-28T00-30-00-454Z-4171138",
+          "outcome": "needs-attention",
+          "finishedAt": "2026-11-28T00:30:00.832Z"
+        }
+      },
+      "notices": [
+        {
+          "phase": "start",
+          "status": "sent",
+          "id": "zhc61JaKY2Zv",
+          "topic": "agent-update",
+          "sentAt": 1795825800
+        },
+        {
+          "phase": "exception",
+          "status": "sent",
+          "id": "HfoYMCI6Y7ZH",
+          "topic": "agent-update",
+          "sentAt": 1795825800
+        },
+        {
+          "phase": "end",
+          "status": "sent",
+          "id": "se0fNbgjPv2U",
+          "topic": "agent-update",
+          "sentAt": 1795825942
+        }
+      ],
+      "issues": [
+        "云服务器 / codex：Insufficient disk space for safe update: available 7949754368 bytes; required reserve 8589934592 bytes",
+        "云服务器 / omp：Insufficient disk space for safe update: available 7949754368 bytes; required reserve 8589934592 bytes",
+        "云服务器 / astrbot：Insufficient disk space for safe update: available 7949750272 bytes; required reserve 8589934592 bytes",
+        "云服务器 / napcat：Insufficient disk space for safe update: available 7949750272 bytes; required reserve 8589934592 bytes"
+      ],
+      "warnings": [],
+      "held": []
+    }
+  }
+}

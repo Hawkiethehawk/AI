@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "runId": "2026-12-01T00-30-04-476Z-6536",
+  "host": "local",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-12-01T00:30:04.556Z",
+  "finishedAt": "2026-12-01T00:33:33.575Z",
+  "outcome": "success",
+  "components": [
+    {
+      "id": "codex",
+      "startedAt": "2026-12-01T00:30:07.698Z",
+      "status": "unchanged",
+      "before": "0.172.0",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.172.0",
+      "finishedAt": "2026-12-01T00:30:44.413Z"
+    },
+    {
+      "id": "omp",
+      "startedAt": "2026-12-01T00:30:44.421Z",
+      "status": "updated",
+      "before": "19.3.0",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "19.4.0",
+      "finishedAt": "2026-12-01T00:31:43.906Z"
+    },
+    {
+      "id": "bili",
+      "startedAt": "2026-12-01T00:31:43.912Z",
+      "status": "unchanged",
+      "before": "0.1.218",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.1.218",
+      "finishedAt": "2026-12-01T00:33:33.571Z"
+    }
+  ],
+  "notification": {
+    "status": "accepted",
+    "topic": "agent-update",
+    "roundId": "2026-12-01-1",
+    "unified": {
+      "schema": 2,
+      "roundId": "2026-12-01-1",
+      "date": "2026-12-01",
+      "startedAt": "2026-12-01T00:30:00.625Z",
+      "deadline": "2026-12-01T01:00:00.625Z",
+      "finishedAt": "2026-12-01T00:33:35.588Z",
+      "closed": true,
+      "outcome": "success",
+      "groups": {
+        "local": {
+          "status": "completed",
+          "runId": "2026-12-01T00-30-04-476Z-6536",
+          "outcome": "success",
+          "finishedAt": "2026-12-01T00:33:33.575Z"
+        },
+        "vpshk": {
+          "status": "completed",
+          "runId": "2026-12-01T00-30-00-467Z-1253569",
+          "outcome": "success",
+          "finishedAt": "2026-12-01T00:30:47.148Z"
+        }
+      },
+      "notices": [
+        {
+          "phase": "start",
+          "status": "sent",
+          "id": "2rbsxgM88wRI",
+          "topic": "agent-update",
+          "sentAt": 1796085000
+        },
+        {
+          "phase": "end",
+          "status": "sent",
+          "id": "m59Ghuu4EqCW",
+          "topic": "agent-update",
+          "sentAt": 1796085215
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "held": []
+    }
+  }
+}

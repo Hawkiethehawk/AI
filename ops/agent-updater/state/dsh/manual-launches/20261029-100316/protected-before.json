@@ -1,0 +1,14 @@
+[
+  {
+    "name": "dsh-report-discipline",
+    "source": "workspace:*",
+    "packageFile": "C:\\Users\\cy\\.dsh\\profiles\\desktop\\node_modules\\dsh-report-discipline\\package.json",
+    "sha256": "468002306F5588D148952FD15E8FA4D3BF61448EF92C51160A14CFC00078CD4C"
+  },
+  {
+    "name": "dsh-utools-mcp",
+    "source": "workspace:*",
+    "packageFile": "C:\\Users\\cy\\.dsh\\profiles\\desktop\\node_modules\\dsh-utools-mcp\\package.json",
+    "sha256": "24017D69095C53B25C472932DF7023DF180A20F6377FD6AB01031E0DA37E84B4"
+  }
+]

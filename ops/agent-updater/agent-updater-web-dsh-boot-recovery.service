@@ -1,0 +1,17 @@
+[Unit]
+Description=Prepare interrupted DSH Web update recovery before gateway startup
+After=local-fs.target
+Before=deepseek-harness.service
+
+[Service]
+Type=oneshot
+User=ubuntu
+Group=ubuntu
+UMask=0077
+ExecStart=/usr/bin/node /home/ubuntu/.local/share/agent-updater/dsh-web-start-guard.cjs --prepare-boot
+RemainAfterExit=yes
+TimeoutStartSec=5min
+
+[Install]
+WantedBy=multi-user.target
+

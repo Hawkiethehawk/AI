@@ -1,0 +1,1 @@
+{"port":50467,"host":"127.0.0.1","biliPort":50466,"biliExternal":true,"biliConfig":"E:\\LLM-Sandbox\\Codex\\.scratch\\billion-context-proof-20261026\\fixture-state/bili.json","namespace":"test-astrbot","version":"test","upstreams":{"model":{"baseUrl":"http://127.0.0.1:50465/v1"}}}

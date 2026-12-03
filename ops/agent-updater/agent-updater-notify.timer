@@ -1,0 +1,11 @@
+[Unit]
+Description=Check unified agent-update reporting every minute
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=1min
+AccuracySec=1s
+Unit=agent-updater-notify.service
+
+[Install]
+WantedBy=timers.target

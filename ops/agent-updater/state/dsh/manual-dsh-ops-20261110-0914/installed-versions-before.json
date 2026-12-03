@@ -1,0 +1,782 @@
+[
+  {
+    "Name": "agent-base",
+    "Version": "6.0.2"
+  },
+  {
+    "Name": "ansi-regex",
+    "Version": "5.0.1"
+  },
+  {
+    "Name": "ansi-styles",
+    "Version": "4.3.0"
+  },
+  {
+    "Name": "any-base",
+    "Version": "1.1.0"
+  },
+  {
+    "Name": "asynckit",
+    "Version": "0.4.0"
+  },
+  {
+    "Name": "await-to-js",
+    "Version": "3.0.0"
+  },
+  {
+    "Name": "aws-ssl-profiles",
+    "Version": "1.1.2"
+  },
+  {
+    "Name": "axios",
+    "Version": "1.20.0"
+  },
+  {
+    "Name": "billion-context",
+    "Version": "0.1.213"
+  },
+  {
+    "Name": "bmp-ts",
+    "Version": "1.0.9"
+  },
+  {
+    "Name": "call-bind-apply-helpers",
+    "Version": "1.0.2"
+  },
+  {
+    "Name": "call-bound",
+    "Version": "1.0.4"
+  },
+  {
+    "Name": "camelcase",
+    "Version": "5.3.1"
+  },
+  {
+    "Name": "cliui",
+    "Version": "6.0.0"
+  },
+  {
+    "Name": "clsx",
+    "Version": "2.1.1"
+  },
+  {
+    "Name": "color-convert",
+    "Version": "2.0.1"
+  },
+  {
+    "Name": "color-name",
+    "Version": "1.1.4"
+  },
+  {
+    "Name": "combined-stream",
+    "Version": "1.0.8"
+  },
+  {
+    "Name": "commander",
+    "Version": "13.1.0"
+  },
+  {
+    "Name": "cose-base",
+    "Version": "1.0.3"
+  },
+  {
+    "Name": "crelt",
+    "Version": "1.0.7"
+  },
+  {
+    "Name": "cytoscape",
+    "Version": "3.34.4"
+  },
+  {
+    "Name": "cytoscape-cose-bilkent",
+    "Version": "4.1.0"
+  },
+  {
+    "Name": "cytoscape-fcose",
+    "Version": "2.2.0"
+  },
+  {
+    "Name": "d3",
+    "Version": "7.9.0"
+  },
+  {
+    "Name": "d3-array",
+    "Version": "3.2.4"
+  },
+  {
+    "Name": "d3-axis",
+    "Version": "3.0.0"
+  },
+  {
+    "Name": "d3-brush",
+    "Version": "3.0.0"
+  },
+  {
+    "Name": "d3-chord",
+    "Version": "3.0.1"
+  },
+  {
+    "Name": "d3-color",
+    "Version": "3.1.0"
+  },
+  {
+    "Name": "d3-contour",
+    "Version": "4.0.2"
+  },
+  {
+    "Name": "d3-delaunay",
+    "Version": "6.0.4"
+  },
+  {
+    "Name": "d3-dispatch",
+    "Version": "3.0.1"
+  },
+  {
+    "Name": "d3-drag",
+    "Version": "3.0.0"
+  },
+  {
+    "Name": "d3-dsv",
+    "Version": "3.0.1"
+  },
+  {
+    "Name": "d3-ease",
+    "Version": "3.0.1"
+  },
+  {
+    "Name": "d3-fetch",
+    "Version": "3.0.1"
+  },
+  {
+    "Name": "d3-force",
+    "Version": "3.0.0"
+  },
+  {
+    "Name": "d3-format",
+    "Version": "3.1.2"
+  },
+  {
+    "Name": "d3-geo",
+    "Version": "3.1.1"
+  },
+  {
+    "Name": "d3-hierarchy",
+    "Version": "3.1.2"
+  },
+  {
+    "Name": "d3-interpolate",
+    "Version": "3.0.1"
+  },
+  {
+    "Name": "d3-path",
+    "Version": "3.1.0"
+  },
+  {
+    "Name": "d3-polygon",
+    "Version": "3.0.1"
+  },
+  {
+    "Name": "d3-quadtree",
+    "Version": "3.0.1"
+  },
+  {
+    "Name": "d3-random",
+    "Version": "3.0.1"
+  },
+  {
+    "Name": "d3-sankey",
+    "Version": "0.12.3"
+  },
+  {
+    "Name": "d3-scale",
+    "Version": "4.0.2"
+  },
+  {
+    "Name": "d3-scale-chromatic",
+    "Version": "3.1.0"
+  },
+  {
+    "Name": "d3-selection",
+    "Version": "3.0.0"
+  },
+  {
+    "Name": "d3-shape",
+    "Version": "3.2.0"
+  },
+  {
+    "Name": "d3-time",
+    "Version": "3.1.0"
+  },
+  {
+    "Name": "d3-time-format",
+    "Version": "4.1.0"
+  },
+  {
+    "Name": "d3-timer",
+    "Version": "3.0.1"
+  },
+  {
+    "Name": "d3-transition",
+    "Version": "3.0.1"
+  },
+  {
+    "Name": "d3-zoom",
+    "Version": "3.0.0"
+  },
+  {
+    "Name": "dagre-d3-es",
+    "Version": "7.0.14"
+  },
+  {
+    "Name": "dayjs",
+    "Version": "1.11.23"
+  },
+  {
+    "Name": "debug",
+    "Version": "4.4.3"
+  },
+  {
+    "Name": "decamelize",
+    "Version": "1.2.0"
+  },
+  {
+    "Name": "delaunator",
+    "Version": "5.1.0"
+  },
+  {
+    "Name": "delayed-stream",
+    "Version": "1.0.0"
+  },
+  {
+    "Name": "dijkstrajs",
+    "Version": "1.0.3"
+  },
+  {
+    "Name": "dingtalk-stream",
+    "Version": "v2.1.5"
+  },
+  {
+    "Name": "dompurify",
+    "Version": "3.4.17"
+  },
+  {
+    "Name": "dsh-better-reasoning-effort",
+    "Version": "0.5.4"
+  },
+  {
+    "Name": "dsh-better-sidebar",
+    "Version": "0.30.1"
+  },
+  {
+    "Name": "dsh-claude-style",
+    "Version": "0.20.2"
+  },
+  {
+    "Name": "dsh-connect-workbuddy",
+    "Version": "5.21.3"
+  },
+  {
+    "Name": "dsh-context",
+    "Version": "0.83.0"
+  },
+  {
+    "Name": "dsh-m",
+    "Version": "0.12.10"
+  },
+  {
+    "Name": "dsh-report-discipline",
+    "Version": "0.3.0"
+  },
+  {
+    "Name": "dsh-utools-mcp",
+    "Version": "0.1.0"
+  },
+  {
+    "Name": "dunder-proto",
+    "Version": "1.0.1"
+  },
+  {
+    "Name": "emoji-regex",
+    "Version": "8.0.0"
+  },
+  {
+    "Name": "es-define-property",
+    "Version": "1.0.1"
+  },
+  {
+    "Name": "es-errors",
+    "Version": "1.3.0"
+  },
+  {
+    "Name": "es-object-atoms",
+    "Version": "1.1.2"
+  },
+  {
+    "Name": "es-set-tostringtag",
+    "Version": "2.1.0"
+  },
+  {
+    "Name": "es-toolkit",
+    "Version": "1.52.0"
+  },
+  {
+    "Name": "eventemitter3",
+    "Version": "5.0.4"
+  },
+  {
+    "Name": "exif-parser",
+    "Version": "0.1.12"
+  },
+  {
+    "Name": "fastdom",
+    "Version": "1.0.12"
+  },
+  {
+    "Name": "fflate",
+    "Version": "0.8.3"
+  },
+  {
+    "Name": "file-type",
+    "Version": "21.3.4"
+  },
+  {
+    "Name": "find-up",
+    "Version": "4.1.0"
+  },
+  {
+    "Name": "follow-redirects",
+    "Version": "1.16.2"
+  },
+  {
+    "Name": "form-data",
+    "Version": "4.0.6"
+  },
+  {
+    "Name": "function-bind",
+    "Version": "1.1.2"
+  },
+  {
+    "Name": "generate-function",
+    "Version": "2.3.1"
+  },
+  {
+    "Name": "get-caller-file",
+    "Version": "2.0.5"
+  },
+  {
+    "Name": "get-intrinsic",
+    "Version": "1.3.0"
+  },
+  {
+    "Name": "get-proto",
+    "Version": "1.0.1"
+  },
+  {
+    "Name": "gifwrap",
+    "Version": "0.10.1"
+  },
+  {
+    "Name": "gopd",
+    "Version": "1.2.0"
+  },
+  {
+    "Name": "hachure-fill",
+    "Version": "0.5.2"
+  },
+  {
+    "Name": "has-symbols",
+    "Version": "1.1.0"
+  },
+  {
+    "Name": "has-tostringtag",
+    "Version": "1.0.2"
+  },
+  {
+    "Name": "hasown",
+    "Version": "2.0.4"
+  },
+  {
+    "Name": "https-proxy-agent",
+    "Version": "5.0.1"
+  },
+  {
+    "Name": "iconv-lite",
+    "Version": "0.7.3"
+  },
+  {
+    "Name": "ieee754",
+    "Version": "1.2.1"
+  },
+  {
+    "Name": "image-q",
+    "Version": "4.0.0"
+  },
+  {
+    "Name": "import-meta-resolve",
+    "Version": "4.2.0"
+  },
+  {
+    "Name": "internmap",
+    "Version": "2.0.3"
+  },
+  {
+    "Name": "is-fullwidth-code-point",
+    "Version": "3.0.0"
+  },
+  {
+    "Name": "is-property",
+    "Version": "1.0.2"
+  },
+  {
+    "Name": "jimp",
+    "Version": "1.6.1"
+  },
+  {
+    "Name": "jpeg-js",
+    "Version": "0.4.4"
+  },
+  {
+    "Name": "katex",
+    "Version": "0.16.47"
+  },
+  {
+    "Name": "khroma",
+    "Version": "2.1.0"
+  },
+  {
+    "Name": "layout-base",
+    "Version": "1.0.2"
+  },
+  {
+    "Name": "locate-path",
+    "Version": "5.0.0"
+  },
+  {
+    "Name": "lodash-es",
+    "Version": "4.18.1"
+  },
+  {
+    "Name": "lodash.identity",
+    "Version": "3.0.0"
+  },
+  {
+    "Name": "lodash.merge",
+    "Version": "4.6.2"
+  },
+  {
+    "Name": "lodash.pickby",
+    "Version": "4.6.0"
+  },
+  {
+    "Name": "long",
+    "Version": "5.3.2"
+  },
+  {
+    "Name": "lru.min",
+    "Version": "1.1.5"
+  },
+  {
+    "Name": "luxon",
+    "Version": "3.7.2"
+  },
+  {
+    "Name": "marked",
+    "Version": "16.4.2"
+  },
+  {
+    "Name": "math-intrinsics",
+    "Version": "1.1.0"
+  },
+  {
+    "Name": "mermaid",
+    "Version": "11.17.2"
+  },
+  {
+    "Name": "mime",
+    "Version": "3.0.0"
+  },
+  {
+    "Name": "mime-db",
+    "Version": "1.52.0"
+  },
+  {
+    "Name": "mime-types",
+    "Version": "2.1.35"
+  },
+  {
+    "Name": "ms",
+    "Version": "2.1.3"
+  },
+  {
+    "Name": "mysql2",
+    "Version": "3.24.6"
+  },
+  {
+    "Name": "named-placeholders",
+    "Version": "1.1.6"
+  },
+  {
+    "Name": "object-inspect",
+    "Version": "1.13.4"
+  },
+  {
+    "Name": "omggif",
+    "Version": "1.0.10"
+  },
+  {
+    "Name": "p-limit",
+    "Version": "2.3.0"
+  },
+  {
+    "Name": "p-locate",
+    "Version": "4.1.0"
+  },
+  {
+    "Name": "p-try",
+    "Version": "2.2.0"
+  },
+  {
+    "Name": "package-manager-detector",
+    "Version": "1.9.0"
+  },
+  {
+    "Name": "pako",
+    "Version": "1.0.11"
+  },
+  {
+    "Name": "parse-bmfont-ascii",
+    "Version": "1.0.6"
+  },
+  {
+    "Name": "parse-bmfont-binary",
+    "Version": "1.0.6"
+  },
+  {
+    "Name": "parse-bmfont-xml",
+    "Version": "1.1.6"
+  },
+  {
+    "Name": "path-data-parser",
+    "Version": "0.1.0"
+  },
+  {
+    "Name": "path-exists",
+    "Version": "4.0.0"
+  },
+  {
+    "Name": "pixelmatch",
+    "Version": "5.3.0"
+  },
+  {
+    "Name": "pngjs",
+    "Version": "5.0.0"
+  },
+  {
+    "Name": "points-on-curve",
+    "Version": "0.2.0"
+  },
+  {
+    "Name": "points-on-path",
+    "Version": "0.2.1"
+  },
+  {
+    "Name": "protobufjs",
+    "Version": "7.6.6"
+  },
+  {
+    "Name": "proxy-from-env",
+    "Version": "2.1.0"
+  },
+  {
+    "Name": "qrcode",
+    "Version": "1.5.4"
+  },
+  {
+    "Name": "qrcode-terminal",
+    "Version": "0.12.0"
+  },
+  {
+    "Name": "qs",
+    "Version": "6.16.1"
+  },
+  {
+    "Name": "react-icons",
+    "Version": "5.7.0"
+  },
+  {
+    "Name": "require-directory",
+    "Version": "2.1.1"
+  },
+  {
+    "Name": "require-main-filename",
+    "Version": "2.0.0"
+  },
+  {
+    "Name": "robust-predicates",
+    "Version": "3.0.3"
+  },
+  {
+    "Name": "roughjs",
+    "Version": "4.6.6"
+  },
+  {
+    "Name": "rw",
+    "Version": "1.3.3"
+  },
+  {
+    "Name": "rxjs",
+    "Version": "7.8.2"
+  },
+  {
+    "Name": "safer-buffer",
+    "Version": "2.1.2"
+  },
+  {
+    "Name": "sax",
+    "Version": "1.6.1"
+  },
+  {
+    "Name": "semver",
+    "Version": "7.8.5"
+  },
+  {
+    "Name": "set-blocking",
+    "Version": "2.0.0"
+  },
+  {
+    "Name": "side-channel",
+    "Version": "1.1.1"
+  },
+  {
+    "Name": "side-channel-list",
+    "Version": "1.0.1"
+  },
+  {
+    "Name": "side-channel-map",
+    "Version": "1.0.1"
+  },
+  {
+    "Name": "side-channel-weakmap",
+    "Version": "1.0.2"
+  },
+  {
+    "Name": "simple-xml-to-json",
+    "Version": "1.2.7"
+  },
+  {
+    "Name": "sql-escaper",
+    "Version": "1.5.2"
+  },
+  {
+    "Name": "strictdom",
+    "Version": "1.0.1"
+  },
+  {
+    "Name": "string-width",
+    "Version": "4.2.3"
+  },
+  {
+    "Name": "strip-ansi",
+    "Version": "6.0.1"
+  },
+  {
+    "Name": "strtok3",
+    "Version": "10.6.3"
+  },
+  {
+    "Name": "style-mod",
+    "Version": "4.1.4"
+  },
+  {
+    "Name": "stylis",
+    "Version": "4.4.0"
+  },
+  {
+    "Name": "tinycolor2",
+    "Version": "1.6.0"
+  },
+  {
+    "Name": "tinyexec",
+    "Version": "1.3.1"
+  },
+  {
+    "Name": "token-types",
+    "Version": "6.1.2"
+  },
+  {
+    "Name": "ts-dedent",
+    "Version": "2.3.0"
+  },
+  {
+    "Name": "tslib",
+    "Version": "2.8.1"
+  },
+  {
+    "Name": "uint8array-extras",
+    "Version": "1.6.0"
+  },
+  {
+    "Name": "undici",
+    "Version": "7.30.1"
+  },
+  {
+    "Name": "undici-types",
+    "Version": "8.9.0"
+  },
+  {
+    "Name": "utif2",
+    "Version": "4.1.0"
+  },
+  {
+    "Name": "uuid",
+    "Version": "14.0.3"
+  },
+  {
+    "Name": "w3c-keyname",
+    "Version": "2.2.8"
+  },
+  {
+    "Name": "which-module",
+    "Version": "2.0.1"
+  },
+  {
+    "Name": "wrap-ansi",
+    "Version": "6.2.0"
+  },
+  {
+    "Name": "ws",
+    "Version": "8.22.0"
+  },
+  {
+    "Name": "xml-parse-from-string",
+    "Version": "1.0.1"
+  },
+  {
+    "Name": "xml2js",
+    "Version": "0.5.0"
+  },
+  {
+    "Name": "xmlbuilder",
+    "Version": "11.0.1"
+  },
+  {
+    "Name": "y18n",
+    "Version": "4.0.3"
+  },
+  {
+    "Name": "yaml",
+    "Version": "2.9.1"
+  },
+  {
+    "Name": "yargs",
+    "Version": "15.4.1"
+  },
+  {
+    "Name": "yargs-parser",
+    "Version": "18.1.3"
+  },
+  {
+    "Name": "zod",
+    "Version": "3.25.76"
+  }
+]

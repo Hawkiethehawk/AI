@@ -1,0 +1,40 @@
+{
+  "host": "local",
+  "stateDir": "E:/LLM-Sandbox/Codex/ops/agent-updater/state/local",
+  "workDir": "E:/LLM-Sandbox/Codex/ops/agent-updater",
+  "maxRunSeconds": 1680,
+  "notification": {"mode":"ssh","target":"vpshk","remoteScript":"/home/ubuntu/.local/share/agent-updater/notify.mjs"},
+  "env": {
+    "CI": "true",
+    "NO_COLOR": "1",
+    "USERPROFILE": "C:/Users/cy",
+    "HOME": "C:/Users/cy",
+    "APPDATA": "C:/Users/cy/AppData/Roaming",
+    "LOCALAPPDATA": "C:/Users/cy/AppData/Local",
+    "npm_config_registry": "https://registry.npmjs.org/",
+    "HTTP_PROXY": "",
+    "HTTPS_PROXY": "",
+    "ALL_PROXY": ""
+  },
+  "components": [
+    {
+      "id": "codex",
+      "version": {"file": "C:/Program Files/nodejs/node.exe", "args": ["C:/Users/cy/AppData/Roaming/npm/node_modules/@openai/codex/bin/codex.js", "--version"]},
+      "update": {"file": "C:/Program Files/nodejs/node.exe", "args": ["C:/Program Files/nodejs/node_modules/npm/bin/npm-cli.js", "install", "--global", "--prefix", "C:/Users/cy/AppData/Roaming/npm", "@openai/codex@latest"]},
+      "timeoutSeconds": 300
+    },
+    {
+      "id": "omp",
+      "networkRetries": 2,
+      "version": {"file": "C:/Users/cy/AppData/Local/omp/omp.exe", "args": ["--version"]},
+      "update": {"file": "C:/Users/cy/AppData/Local/omp/omp.exe", "args": ["update"]},
+      "timeoutSeconds": 300
+    },
+    {
+      "id": "bili",
+      "version": {"file": "C:/Program Files/nodejs/node.exe", "args": ["-p", "require('C:/Users/cy/AppData/Roaming/npm/node_modules/billion-context/package.json').version"]},
+      "update": {"file": "C:/Program Files/nodejs/node.exe", "args": ["C:/Program Files/nodejs/node_modules/npm/bin/npm-cli.js", "install", "--global", "--prefix", "C:/Users/cy/AppData/Roaming/npm", "billion-context@latest", "--registry=https://registry.npmjs.org/"]},
+      "timeoutSeconds": 600
+    }
+  ]
+}

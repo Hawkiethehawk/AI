@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "runId": "2026-11-04T01-06-27-758Z-48000",
+  "host": "local-dsh",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-11-04",
+  "timezone": "Asia/Shanghai",
+  "mode": "check-only",
+  "startedAt": "2026-11-04T01:06:27.791Z",
+  "finishedAt": "2026-11-04T01:06:43.815Z",
+  "outcome": "success",
+  "components": [
+    {
+      "id": "dsh-plugins",
+      "startedAt": "2026-11-04T01:06:27.801Z",
+      "status": "success",
+      "detailFile": "E:\\LLM-Sandbox\\Codex\\ops\\agent-updater\\state\\dsh\\runs\\2026-11-04T01-06-27-758Z-48000\\dsh-result.json",
+      "updated": [],
+      "pendingRestart": false,
+      "issues": [],
+      "finishedAt": "2026-11-04T01:06:43.767Z"
+    }
+  ]
+}

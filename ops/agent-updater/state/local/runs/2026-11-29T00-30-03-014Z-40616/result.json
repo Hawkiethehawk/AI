@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "runId": "2026-11-29T00-30-03-014Z-40616",
+  "host": "local",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-11-29T00:30:03.076Z",
+  "finishedAt": "2026-11-29T00:32:17.711Z",
+  "outcome": "success",
+  "components": [
+    {
+      "id": "codex",
+      "startedAt": "2026-11-29T00:30:06.258Z",
+      "status": "unchanged",
+      "before": "0.172.0",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.172.0",
+      "finishedAt": "2026-11-29T00:30:26.836Z"
+    },
+    {
+      "id": "omp",
+      "startedAt": "2026-11-29T00:30:26.841Z",
+      "status": "unchanged",
+      "before": "19.2.1",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "19.2.1",
+      "finishedAt": "2026-11-29T00:30:35.839Z"
+    },
+    {
+      "id": "bili",
+      "startedAt": "2026-11-29T00:30:35.841Z",
+      "status": "unchanged",
+      "before": "0.1.217",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.1.217",
+      "finishedAt": "2026-11-29T00:32:17.708Z"
+    }
+  ],
+  "notification": {
+    "status": "accepted",
+    "topic": "agent-update",
+    "roundId": "2026-11-29-1",
+    "unified": {
+      "schema": 2,
+      "roundId": "2026-11-29-1",
+      "date": "2026-11-29",
+      "startedAt": "2026-11-29T00:30:00.530Z",
+      "deadline": "2026-11-29T01:00:00.530Z",
+      "finishedAt": "2026-11-29T00:32:19.589Z",
+      "closed": true,
+      "outcome": "needs-attention",
+      "groups": {
+        "local": {
+          "status": "completed",
+          "runId": "2026-11-29T00-30-03-014Z-40616",
+          "outcome": "success",
+          "finishedAt": "2026-11-29T00:32:17.711Z"
+        },
+        "vpshk": {
+          "status": "completed",
+          "runId": "2026-11-29T00-30-00-419Z-399694",
+          "outcome": "needs-attention",
+          "finishedAt": "2026-11-29T00:30:54.818Z"
+        }
+      },
+      "notices": [
+        {
+          "phase": "start",
+          "status": "sent",
+          "id": "OSJWXX4pu7dW",
+          "topic": "agent-update",
+          "sentAt": 1795912200
+        },
+        {
+          "phase": "exception",
+          "status": "sent",
+          "id": "rev9ENpBek3p",
+          "topic": "agent-update",
+          "sentAt": 1795912253
+        },
+        {
+          "phase": "end",
+          "status": "sent",
+          "id": "b3Bqqr9ZlVsu",
+          "topic": "agent-update",
+          "sentAt": 1795912339
+        }
+      ],
+      "issues": [
+        "云服务器 / astrbot：Update returned a nonzero exit code",
+        "云服务器 / napcat：Update returned a nonzero exit code"
+      ],
+      "warnings": [],
+      "held": []
+    }
+  }
+}

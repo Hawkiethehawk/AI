@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "runId": "2026-10-29T02-12-55-908Z-25496",
+  "host": "local-dsh",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-10-29",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-10-29T02:12:55.933Z",
+  "finishedAt": "2026-10-29T02:13:25.085Z",
+  "outcome": "needs-attention",
+  "components": [
+    {
+      "id": "dsh-plugins",
+      "startedAt": "2026-10-29T02:12:58.053Z",
+      "status": "needs-attention",
+      "detailFile": "E:\\LLM-Sandbox\\Codex\\ops\\agent-updater\\state\\dsh\\runs\\2026-10-29T02-12-55-908Z-25496\\dsh-result.json",
+      "updated": [
+        "@michengai/dsh-im-connect",
+        "dsh-ops",
+        "dsh-m"
+      ],
+      "pendingRestart": true,
+      "issues": [
+        {
+          "name": "dsh-connect-workbuddy",
+          "status": "unverified",
+          "reason": "Installed version changed after dsh-m discovery; recheck before updating"
+        },
+        {
+          "name": "dsh-our-free-model",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a full upstream GitHub commit"
+        }
+      ],
+      "finishedAt": "2026-10-29T02:13:23.393Z"
+    }
+  ],
+  "notification": {
+    "status": "accepted",
+    "topic": "agent-update",
+    "roundId": "2026-10-29-4",
+    "unified": {
+      "schema": 2,
+      "roundId": "2026-10-29-4",
+      "date": "2026-10-29",
+      "startedAt": "2026-10-29T02:12:57.469Z",
+      "deadline": "2026-10-29T02:42:57.469Z",
+      "finishedAt": "2026-10-29T02:13:26.508Z",
+      "closed": true,
+      "outcome": "needs-attention",
+      "groups": {
+        "local": {
+          "status": "completed",
+          "runId": "2026-10-29T00-30-03-267Z-19448",
+          "outcome": "success",
+          "finishedAt": "2026-10-29T00:31:19.115Z"
+        },
+        "local-dsh": {
+          "status": "completed",
+          "runId": "2026-10-29T02-12-55-908Z-25496",
+          "outcome": "needs-attention",
+          "finishedAt": "2026-10-29T02:13:25.085Z"
+        },
+        "vpshk": {
+          "status": "completed",
+          "runId": "2026-10-29T00-30-00-822Z-847308",
+          "outcome": "success",
+          "finishedAt": "2026-10-29T00:31:23.521Z"
+        }
+      },
+      "notices": [
+        {
+          "phase": "start",
+          "status": "sent",
+          "id": "kPY649Hikb1q",
+          "topic": "agent-update",
+          "sentAt": 1793239977
+        },
+        {
+          "phase": "exception",
+          "status": "sent",
+          "id": "yBeAFouiNrmO",
+          "topic": "agent-update",
+          "sentAt": 1793240004
+        },
+        {
+          "phase": "end",
+          "status": "sent",
+          "id": "xVdVstyU7VfU",
+          "topic": "agent-update",
+          "sentAt": 1793240006
+        }
+      ],
+      "issues": [
+        "本机 DSH / dsh-plugins：待启动验收",
+        "本机 DSH / dsh-connect-workbuddy：Installed version changed after dsh-m discovery; recheck before updating",
+        "本机 DSH / dsh-our-free-model：dsh-m did not verify a full upstream GitHub commit"
+      ]
+    }
+  }
+}

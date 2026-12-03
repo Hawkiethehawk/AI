@@ -1,0 +1,12 @@
+[Unit]
+Description=Reconcile unified agent-update notifications and missing hosts
+After=network-online.target ntfy.service
+
+[Service]
+Type=oneshot
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/.local/share/agent-updater
+ExecStart=/usr/bin/node /home/ubuntu/.local/share/agent-updater/notify.mjs --flush
+TimeoutStartSec=120
+UMask=0077

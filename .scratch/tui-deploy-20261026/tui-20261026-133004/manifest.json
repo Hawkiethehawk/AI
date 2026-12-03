@@ -1,0 +1,17 @@
+{
+  "release": "tui-20261026-133004",
+  "baseline_gateway_sha256": "0fd59e8ae477aa985d6e6bd5a13b8c2185cf1bfe3800705b976dbf66146c04c9",
+  "files": {
+    "tui/index.html": "703cef92f0d66bf7e0e5d92f412e6b2689ae4658fe0f78b6e93d3a0ed628a1d2",
+    "tui/app.js": "9eb213f6677a3d51531ad40ab8578923abd91bc332f04d25d27796c22492049b",
+    "tui/core.js": "468d8deaf43f19edfe70a3c7f578983f8a2cd456c7505b5e1273cf9a2b1aed7c",
+    "tui/desktop-client.js": "1341915ac913e8c969cd3be1dde85d61b05bb24f0a4561e35e2118ff2f197767",
+    "tui/workspace.css": "ca7316158809ea83f6ef93519b7238ae8b086ac41e5b7adf4a68dc4c707a2cc3",
+    "tui/icon.png": "2f1b40f9f15f0e947de177707ce3ecd8eacd23e9218909bcc3c9b4d1282da771",
+    "tui/vendor/xterm.js": "f68403f92e5552d69fab42d98571c8e16b6f03cba3e5233b4c8a99d3eb9d4653",
+    "tui/vendor/xterm.css": "df5c6a47028d56c50f5eb8e3c099a04afd76ad0a20554bac93f8eec55b61ca10",
+    "tui/vendor/addon-fit.js": "3f43135a129d65e79195b184ced2777262428946a758d2b0d17dcbcf875f2988",
+    "tui/vendor/addon-webgl.js": "ad34fa74eea7fae60609901aa3ed7508bb5c208ef1314b983a40d7d40cb1a667",
+    "gateway.js": "2cd392f3a8be06553173705e308b195fe2f4dff87c92bc4335ba16e5bc0617f6"
+  }
+}

@@ -1,0 +1,12 @@
+[Unit]
+Description=Update coding agents at 08:30 Asia/Shanghai
+
+[Timer]
+OnCalendar=*-*-* 08:30:00 Asia/Shanghai
+Persistent=true
+AccuracySec=1s
+RandomizedDelaySec=0
+Unit=agent-updater.service
+
+[Install]
+WantedBy=timers.target

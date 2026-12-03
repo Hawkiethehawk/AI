@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "runId": "2026-11-18T00-30-02-636Z-34872",
+  "host": "local",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-11-18",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-11-18T00:30:02.684Z",
+  "finishedAt": "2026-11-18T00:33:12.634Z",
+  "outcome": "success",
+  "components": [
+    {
+      "id": "codex",
+      "startedAt": "2026-11-18T00:30:03.188Z",
+      "status": "updated",
+      "before": "0.169.0",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.169.1",
+      "finishedAt": "2026-11-18T00:30:47.731Z"
+    },
+    {
+      "id": "omp",
+      "startedAt": "2026-11-18T00:30:47.735Z",
+      "status": "updated",
+      "before": "18.22.0",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "18.22.1",
+      "finishedAt": "2026-11-18T00:31:16.047Z"
+    },
+    {
+      "id": "bili",
+      "startedAt": "2026-11-18T00:31:16.051Z",
+      "status": "updated",
+      "before": "0.1.215",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.1.216",
+      "finishedAt": "2026-11-18T00:33:12.631Z"
+    }
+  ],
+  "notification": {
+    "status": "failed",
+    "reason": "Unified reporting SSH failed (exit 255): an-in-the-middle attack)!\r\nIt is also possible that a host key has just been changed.\r\nThe fingerprint for the ED25519 key sent by the remote host is\nSHA256:ZX6F8Oih90z7OyMUjJK0wP6kqtXtuJPzNf4nbHSed4I.\r\nPlease contact your system administrator.\r\nAdd correct host key in C:\\\\Users\\\\cy/.ssh/known_hosts to get rid of this message.\r\nOffending ED25519 key in C:\\\\Users\\\\cy/.ssh/known_hosts:5\r\nHost key for 207.57.124.25 has changed and you have requested strict checking.\r\nHost key verification failed.\r\n"
+  }
+}

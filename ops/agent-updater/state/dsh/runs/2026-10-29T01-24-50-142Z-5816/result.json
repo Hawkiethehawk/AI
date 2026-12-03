@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "runId": "2026-10-29T01-24-50-142Z-5816",
+  "host": "local-dsh",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-10-29",
+  "timezone": "Asia/Shanghai",
+  "mode": "check-only",
+  "startedAt": "2026-10-29T01:24:50.179Z",
+  "finishedAt": "2026-10-29T01:25:43.908Z",
+  "outcome": "needs-attention",
+  "components": [
+    {
+      "id": "dsh-plugins",
+      "startedAt": "2026-10-29T01:24:50.186Z",
+      "status": "needs-attention",
+      "detailFile": "E:\\LLM-Sandbox\\Codex\\ops\\agent-updater\\state\\dsh\\runs\\2026-10-29T01-24-50-142Z-5816\\dsh-result.json",
+      "updated": [],
+      "pendingRestart": false,
+      "issues": [
+        {
+          "name": "billion-context",
+          "status": "unverified",
+          "reason": "npm metadata lookup failed: npm warn Unknown user config \"allow-scripts\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n"
+        }
+      ],
+      "finishedAt": "2026-10-29T01:25:43.905Z"
+    }
+  ]
+}

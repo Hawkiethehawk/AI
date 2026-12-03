@@ -1,0 +1,33 @@
+{
+  "enabled": true,
+  "fish": {
+    "enabled": true,
+    "engines": ["lens", "saucenao", "tracemoe"],
+    "timeoutMs": 45000,
+    "maxAccounts": 3,
+    "strictConsensus": true,
+    "proxy": "",
+    "browserExe": "/usr/bin/google-chrome",
+    "foundImage": "",
+    "sendOnMiss": false,
+    "cooldownSec": 30
+  },
+  "jm": {
+    "enabled": true,
+    "exe": "./.venv/bin/jmcomic",
+    "option": "./jm/option.yml",
+    "flag": "./.disabled",
+    "outDir": "./漫画",
+    "pythonPath": "./.venv/bin/python",
+    "sendMode": "pdf",
+    "maxImages": 20,
+    "imagesPerMessage": 3,
+    "maxPdfBytes": 104857600,
+    "timeoutMs": 600000,
+    "maxJobLogChars": 6000,
+    "keepBusinessDays": 0,
+    "maxAlbums": 0,
+    "pruneCount": 4,
+    "shred": true
+  }
+}

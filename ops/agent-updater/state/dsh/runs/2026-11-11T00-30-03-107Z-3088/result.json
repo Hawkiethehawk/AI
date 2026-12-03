@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "runId": "2026-11-11T00-30-03-107Z-3088",
+  "host": "local-dsh",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-11-11",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-11-11T00:30:03.169Z",
+  "finishedAt": "2026-11-11T00:32:43.594Z",
+  "outcome": "success",
+  "components": [
+    {
+      "id": "dsh-plugins",
+      "startedAt": "2026-11-11T00:30:09.514Z",
+      "status": "success",
+      "detailFile": "E:\\LLM-Sandbox\\Codex\\ops\\agent-updater\\state\\dsh\\runs\\2026-11-11T00-30-03-107Z-3088\\dsh-result.json",
+      "updated": [
+        "@michengai/dsh-btw",
+        "@michengai/dsh-code-review",
+        "@michengai/dsh-im-connect",
+        "@michengai/dsh-skills-manager",
+        "dsh-claude-style",
+        "dsh-context",
+        "dsh-m"
+      ],
+      "pendingRestart": false,
+      "lifecycle": {
+        "initial": {
+          "listeningPorts": [
+            55407,
+            55406,
+            55403,
+            9230
+          ],
+          "pids": [
+            58160
+          ],
+          "action": "status",
+          "hostPids": [
+            56176
+          ],
+          "visibleWindows": 1,
+          "running": true,
+          "hidden": false,
+          "ready": true
+        },
+        "stoppingAt": "2026-11-11T00:30:19.876Z",
+        "stop": {
+          "action": "stop",
+          "stopped": true,
+          "processes": [
+            {
+              "gracefulResult": 0,
+              "forced": false,
+              "pid": 58160
+            }
+          ]
+        },
+        "restart": {
+          "action": "start",
+          "hostPids": [
+            55744
+          ],
+          "hidden": true,
+          "listeningPorts": [
+            58299,
+            58298,
+            58295
+          ],
+          "ready": true,
+          "running": true,
+          "visibleWindows": 0,
+          "pids": [
+            33636,
+            35760
+          ]
+        },
+        "restartedAt": "2026-11-11T00:32:43.559Z"
+      },
+      "issues": [],
+      "finishedAt": "2026-11-11T00:32:43.587Z"
+    }
+  ],
+  "notification": {
+    "status": "accepted",
+    "topic": "agent-update",
+    "roundId": "2026-11-11-1",
+    "unified": {
+      "schema": 2,
+      "roundId": "2026-11-11-1",
+      "date": "2026-11-11",
+      "startedAt": "2026-11-11T00:30:00.653Z",
+      "deadline": "2026-11-11T01:00:00.653Z",
+      "finishedAt": "2026-11-11T00:32:45.203Z",
+      "closed": true,
+      "outcome": "success",
+      "groups": {
+        "local": {
+          "status": "completed",
+          "runId": "2026-11-11T00-30-02-885Z-57648",
+          "outcome": "success",
+          "finishedAt": "2026-11-11T00:32:42.672Z"
+        },
+        "local-dsh": {
+          "status": "completed",
+          "runId": "2026-11-11T00-30-03-107Z-3088",
+          "outcome": "success",
+          "finishedAt": "2026-11-11T00:32:43.594Z"
+        },
+        "vpshk": {
+          "status": "completed",
+          "runId": "2026-11-11T00-30-00-528Z-3047473",
+          "outcome": "success",
+          "finishedAt": "2026-11-11T00:30:48.995Z"
+        }
+      },
+      "notices": [
+        {
+          "phase": "start",
+          "status": "sent",
+          "id": "z0zHH1Ad1nb5",
+          "topic": "agent-update",
+          "sentAt": 1794357000
+        },
+        {
+          "phase": "end",
+          "status": "sent",
+          "id": "eVvqnuBBH1Bw",
+          "topic": "agent-update",
+          "sentAt": 1794357165
+        }
+      ],
+      "issues": []
+    }
+  }
+}

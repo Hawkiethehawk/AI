@@ -1,0 +1,645 @@
+{
+  "schema": 1,
+  "profile": "desktop",
+  "mode": "apply",
+  "startedAt": "2026-10-31T00:30:08.242Z",
+  "finishedAt": "2026-10-31T00:32:52.184Z",
+  "outcome": "success",
+  "pendingRestart": false,
+  "plugins": [
+    {
+      "name": "@kenz1117/dsh-ui-usage-billing",
+      "source": "1.8.1",
+      "before": "1.8.1",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "1.8.1"
+      },
+      "target": "1.8.1",
+      "finishedAt": "2026-10-31T00:30:28.404Z",
+      "current": "1.8.1"
+    },
+    {
+      "name": "@liustack/modsearch",
+      "source": "5.10.11",
+      "before": "5.10.11",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "5.10.11"
+      },
+      "target": "5.10.11",
+      "finishedAt": "2026-10-31T00:30:28.408Z",
+      "current": "5.10.11"
+    },
+    {
+      "name": "@michengai/dsh-agency-agents",
+      "source": "1.2.19",
+      "before": "1.2.19",
+      "status": "updated",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "1.2.20"
+      },
+      "target": "1.2.20",
+      "restoreSpec": "1.2.19",
+      "exitCode": 0,
+      "after": "1.2.20",
+      "finishedAt": "2026-10-31T00:30:54.294Z",
+      "current": "1.2.20"
+    },
+    {
+      "name": "@michengai/dsh-automation",
+      "source": "1.0.13",
+      "before": "1.0.13",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "1.0.13"
+      },
+      "target": "1.0.13",
+      "finishedAt": "2026-10-31T00:30:54.298Z",
+      "current": "1.0.13"
+    },
+    {
+      "name": "@michengai/dsh-btw",
+      "source": "1.3.0",
+      "before": "1.3.0",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "1.3.0"
+      },
+      "target": "1.3.0",
+      "finishedAt": "2026-10-31T00:30:54.301Z",
+      "current": "1.3.0"
+    },
+    {
+      "name": "@michengai/dsh-code-review",
+      "source": "1.0.5",
+      "before": "1.0.5",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "1.0.5"
+      },
+      "target": "1.0.5",
+      "finishedAt": "2026-10-31T00:30:54.304Z",
+      "current": "1.0.5"
+    },
+    {
+      "name": "@michengai/dsh-im-connect",
+      "source": "1.0.20",
+      "before": "1.0.20",
+      "status": "updated",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "1.0.21"
+      },
+      "target": "1.0.21",
+      "restoreSpec": "1.0.20",
+      "exitCode": 0,
+      "after": "1.0.21",
+      "finishedAt": "2026-10-31T00:31:08.063Z",
+      "current": "1.0.21"
+    },
+    {
+      "name": "@michengai/dsh-pua",
+      "source": "1.0.5",
+      "before": "1.0.5",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "1.0.5"
+      },
+      "target": "1.0.5",
+      "finishedAt": "2026-10-31T00:31:08.066Z",
+      "current": "1.0.5"
+    },
+    {
+      "name": "@michengai/dsh-simplify",
+      "source": "1.0.5",
+      "before": "1.0.5",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "1.0.5"
+      },
+      "target": "1.0.5",
+      "finishedAt": "2026-10-31T00:31:08.068Z",
+      "current": "1.0.5"
+    },
+    {
+      "name": "@michengai/dsh-skills-manager",
+      "source": "1.2.23",
+      "before": "1.2.23",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "1.2.23"
+      },
+      "target": "1.2.23",
+      "finishedAt": "2026-10-31T00:31:08.071Z",
+      "current": "1.2.23"
+    },
+    {
+      "name": "@openviking/dsh-memory-plugin",
+      "source": "0.5.31",
+      "before": "0.5.31",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "0.5.31"
+      },
+      "target": "0.5.31",
+      "finishedAt": "2026-10-31T00:31:08.073Z",
+      "current": "0.5.31"
+    },
+    {
+      "name": "@tt-a1i/archify-dsh",
+      "source": "1.0.0",
+      "before": "1.0.0",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "1.0.0"
+      },
+      "target": "1.0.0",
+      "finishedAt": "2026-10-31T00:31:08.076Z",
+      "current": "1.0.0"
+    },
+    {
+      "name": "@wxg-prc-cpg/browser-skill-dsh-plugin",
+      "source": "0.3.3",
+      "before": "0.3.3",
+      "status": "updated",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "0.4.0"
+      },
+      "target": "0.4.0",
+      "restoreSpec": "0.3.3",
+      "exitCode": 0,
+      "after": "0.4.0",
+      "finishedAt": "2026-10-31T00:31:17.579Z",
+      "current": "0.4.0"
+    },
+    {
+      "name": "billion-context",
+      "source": "^0.1.209",
+      "before": "0.1.209",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "0.1.209"
+      },
+      "target": "0.1.209",
+      "finishedAt": "2026-10-31T00:31:17.582Z",
+      "current": "0.1.209"
+    },
+    {
+      "name": "dsh-better-reasoning-effort",
+      "source": "0.5.4",
+      "before": "0.5.4",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "0.5.4"
+      },
+      "target": "0.5.4",
+      "finishedAt": "2026-10-31T00:31:17.584Z",
+      "current": "0.5.4"
+    },
+    {
+      "name": "dsh-better-sidebar",
+      "source": "0.28.2",
+      "before": "0.28.2",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "0.28.2"
+      },
+      "target": "0.28.2",
+      "finishedAt": "2026-10-31T00:31:17.587Z",
+      "current": "0.28.2"
+    },
+    {
+      "name": "dsh-claude-style",
+      "source": "0.19.5",
+      "before": "0.19.5",
+      "status": "updated",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "0.19.6"
+      },
+      "target": "0.19.6",
+      "restoreSpec": "0.19.5",
+      "exitCode": 0,
+      "after": "0.19.6",
+      "finishedAt": "2026-10-31T00:31:23.978Z",
+      "current": "0.19.6"
+    },
+    {
+      "name": "dsh-connect-workbuddy",
+      "source": "5.14.1",
+      "before": "5.14.1",
+      "status": "updated",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "5.15.2"
+      },
+      "target": "5.15.2",
+      "restoreSpec": "5.14.1",
+      "exitCode": 0,
+      "after": "5.15.2",
+      "finishedAt": "2026-10-31T00:31:31.431Z",
+      "current": "5.15.2"
+    },
+    {
+      "name": "dsh-context",
+      "source": "0.78.1",
+      "before": "0.78.1",
+      "status": "updated",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "0.78.2"
+      },
+      "target": "0.78.2",
+      "restoreSpec": "0.78.1",
+      "exitCode": 0,
+      "after": "0.78.2",
+      "finishedAt": "2026-10-31T00:31:48.463Z",
+      "current": "0.78.2"
+    },
+    {
+      "name": "dsh-ops",
+      "source": "0.4.4",
+      "before": "0.4.4",
+      "status": "unchanged",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "0.4.4"
+      },
+      "target": "0.4.4",
+      "finishedAt": "2026-10-31T00:31:48.467Z",
+      "current": "0.4.4"
+    },
+    {
+      "name": "dsh-report-discipline",
+      "source": "workspace:*",
+      "before": "0.3.0",
+      "status": "local-kept",
+      "finishedAt": "2026-10-31T00:31:48.469Z",
+      "current": "0.3.0"
+    },
+    {
+      "name": "dsh-utools-mcp",
+      "source": "workspace:*",
+      "before": "0.1.0",
+      "status": "local-kept",
+      "finishedAt": "2026-10-31T00:31:48.472Z",
+      "current": "0.1.0"
+    },
+    {
+      "name": "dsh-m",
+      "source": "0.11.1",
+      "before": "0.11.1",
+      "status": "updated",
+      "selection": {
+        "provider": "dsh-m",
+        "kind": "npm",
+        "version": "0.11.6"
+      },
+      "target": "0.11.6",
+      "restoreSpec": "0.11.1",
+      "exitCode": 0,
+      "after": "0.11.6",
+      "finishedAt": "2026-10-31T00:31:55.803Z",
+      "current": "0.11.6"
+    }
+  ],
+  "sources": {
+    "npm": "https://registry.npmjs.org/",
+    "catalog": "https://raw.githubusercontent.com/iasiv5/dsh-m/main/registry.json",
+    "mirrorFallback": false
+  },
+  "desktopRunning": true,
+  "discovery": {
+    "provider": "dsh-m",
+    "version": "0.11.1",
+    "profileDir": "C:\\Users\\cy\\.dsh\\profiles\\desktop",
+    "complete": true,
+    "checkedAt": "2026-10-31T00:30:17.435Z",
+    "registry": {
+      "configuredAddress": "https://raw.githubusercontent.com/iasiv5/dsh-m/main/registry.json",
+      "activeAddress": "https://raw.githubusercontent.com/iasiv5/dsh-m/main/registry.json",
+      "source": "custom-url",
+      "status": "ready",
+      "isDefault": false,
+      "stale": false,
+      "fetchedAt": "2026-10-31T00:30:16.433Z",
+      "errors": [],
+      "count": 24
+    },
+    "community": {
+      "enabled": false,
+      "status": "disabled",
+      "version": null,
+      "checkedAt": null,
+      "fetchedAt": null,
+      "route": null,
+      "acceptedCount": 0,
+      "upstreamCount": null,
+      "displaced": 0,
+      "skippedDirty": 0,
+      "skippedSubpathNoNpm": 0,
+      "errors": [],
+      "warnings": []
+    },
+    "items": [
+      {
+        "pkg": "@kenz1117/dsh-ui-usage-billing",
+        "name": "@kenz1117/dsh-ui-usage-billing",
+        "spec": "1.8.1",
+        "source": "npm",
+        "version": "1.8.1",
+        "latestVersion": "1.8.1",
+        "outdated": false
+      },
+      {
+        "pkg": "@liustack/modsearch",
+        "name": "@liustack/modsearch",
+        "spec": "5.10.11",
+        "source": "npm",
+        "version": "5.10.11",
+        "registryId": "modsearch",
+        "latestVersion": "5.10.11",
+        "outdated": false
+      },
+      {
+        "pkg": "@michengai/dsh-agency-agents",
+        "name": "@michengai/dsh-agency-agents",
+        "spec": "1.2.19",
+        "source": "npm",
+        "version": "1.2.19",
+        "latestVersion": "1.2.20",
+        "outdated": true
+      },
+      {
+        "pkg": "@michengai/dsh-automation",
+        "name": "@michengai/dsh-automation",
+        "spec": "1.0.13",
+        "source": "npm",
+        "version": "1.0.13",
+        "latestVersion": "1.0.13",
+        "outdated": false
+      },
+      {
+        "pkg": "@michengai/dsh-btw",
+        "name": "@michengai/dsh-btw",
+        "spec": "1.3.0",
+        "source": "npm",
+        "version": "1.3.0",
+        "latestVersion": "1.3.0",
+        "outdated": false
+      },
+      {
+        "pkg": "@michengai/dsh-code-review",
+        "name": "@michengai/dsh-code-review",
+        "spec": "1.0.5",
+        "source": "npm",
+        "version": "1.0.5",
+        "latestVersion": "1.0.5",
+        "outdated": false
+      },
+      {
+        "pkg": "@michengai/dsh-im-connect",
+        "name": "@michengai/dsh-im-connect",
+        "spec": "1.0.20",
+        "source": "npm",
+        "version": "1.0.20",
+        "latestVersion": "1.0.21",
+        "outdated": true
+      },
+      {
+        "pkg": "@michengai/dsh-pua",
+        "name": "@michengai/dsh-pua",
+        "spec": "1.0.5",
+        "source": "npm",
+        "version": "1.0.5",
+        "latestVersion": "1.0.5",
+        "outdated": false
+      },
+      {
+        "pkg": "@michengai/dsh-simplify",
+        "name": "@michengai/dsh-simplify",
+        "spec": "1.0.5",
+        "source": "npm",
+        "version": "1.0.5",
+        "latestVersion": "1.0.5",
+        "outdated": false
+      },
+      {
+        "pkg": "@michengai/dsh-skills-manager",
+        "name": "@michengai/dsh-skills-manager",
+        "spec": "1.2.23",
+        "source": "npm",
+        "version": "1.2.23",
+        "latestVersion": "1.2.23",
+        "outdated": false
+      },
+      {
+        "pkg": "@openviking/dsh-memory-plugin",
+        "name": "@openviking/dsh-memory-plugin",
+        "spec": "0.5.31",
+        "source": "npm",
+        "version": "0.5.31",
+        "latestVersion": "0.5.31",
+        "outdated": false
+      },
+      {
+        "pkg": "@tt-a1i/archify-dsh",
+        "name": "@tt-a1i/archify-dsh",
+        "spec": "1.0.0",
+        "source": "npm",
+        "version": "1.0.0",
+        "latestVersion": "1.0.0",
+        "outdated": false
+      },
+      {
+        "pkg": "@wxg-prc-cpg/browser-skill-dsh-plugin",
+        "name": "@wxg-prc-cpg/browser-skill-dsh-plugin",
+        "spec": "0.3.3",
+        "source": "npm",
+        "version": "0.3.3",
+        "registryId": "browser-skill-dsh-plugin",
+        "latestVersion": "0.4.0",
+        "outdated": true
+      },
+      {
+        "pkg": "billion-context",
+        "name": "billion-context",
+        "spec": "^0.1.209",
+        "source": "npm",
+        "version": "0.1.209",
+        "latestVersion": "0.1.209",
+        "outdated": false
+      },
+      {
+        "pkg": "dsh-better-reasoning-effort",
+        "name": "dsh-better-reasoning-effort",
+        "spec": "0.5.4",
+        "source": "npm",
+        "version": "0.5.4",
+        "latestVersion": "0.5.4",
+        "outdated": false
+      },
+      {
+        "pkg": "dsh-better-sidebar",
+        "name": "dsh-better-sidebar",
+        "spec": "0.28.2",
+        "source": "npm",
+        "version": "0.28.2",
+        "registryId": "dsh-better-sidebar",
+        "latestVersion": "0.28.2",
+        "outdated": false
+      },
+      {
+        "pkg": "dsh-claude-style",
+        "name": "dsh-claude-style",
+        "spec": "0.19.5",
+        "source": "npm",
+        "version": "0.19.5",
+        "latestVersion": "0.19.6",
+        "outdated": true
+      },
+      {
+        "pkg": "dsh-connect-workbuddy",
+        "name": "dsh-connect-workbuddy",
+        "spec": "5.14.1",
+        "source": "npm",
+        "version": "5.14.1",
+        "latestVersion": "5.15.2",
+        "outdated": true
+      },
+      {
+        "pkg": "dsh-context",
+        "name": "dsh-context",
+        "spec": "0.78.1",
+        "source": "npm",
+        "version": "0.78.1",
+        "registryId": "dsh-context",
+        "latestVersion": "0.78.2",
+        "outdated": true
+      },
+      {
+        "pkg": "dsh-m",
+        "name": "dsh-m",
+        "spec": "0.11.1",
+        "source": "npm",
+        "version": "0.11.1",
+        "registryId": "dsh-m",
+        "latestVersion": "0.11.6",
+        "outdated": true
+      },
+      {
+        "pkg": "dsh-ops",
+        "name": "dsh-ops",
+        "spec": "0.4.4",
+        "source": "npm",
+        "version": "0.4.4",
+        "registryId": "dsh-ops",
+        "latestVersion": "0.4.4",
+        "outdated": false
+      },
+      {
+        "pkg": "dsh-report-discipline",
+        "name": "dsh-report-discipline",
+        "spec": "workspace:*",
+        "source": "npm",
+        "version": "0.3.0"
+      },
+      {
+        "pkg": "dsh-utools-mcp",
+        "name": "dsh-utools-mcp",
+        "spec": "workspace:*",
+        "source": "npm",
+        "version": "0.1.0"
+      }
+    ],
+    "status": "verified"
+  },
+  "lifecycle": {
+    "initial": {
+      "pids": [
+        43424
+      ],
+      "hidden": true,
+      "action": "status",
+      "visibleWindows": 0,
+      "ready": true,
+      "listeningPorts": [
+        49728,
+        49727,
+        49725,
+        9230
+      ],
+      "hostPids": [
+        33048
+      ],
+      "running": true
+    },
+    "stoppingAt": "2026-10-31T00:30:17.981Z",
+    "stop": {
+      "stopped": true,
+      "action": "stop",
+      "processes": [
+        {
+          "forced": false,
+          "gracefulResult": 0,
+          "pid": 43424
+        }
+      ]
+    },
+    "restart": {
+      "action": "start",
+      "visibleWindows": 0,
+      "listeningPorts": [
+        62483,
+        62478,
+        62469
+      ],
+      "hidden": true,
+      "ready": true,
+      "running": true,
+      "pids": [
+        45600
+      ],
+      "hostPids": [
+        2716
+      ]
+    },
+    "restartedAt": "2026-10-31T00:32:52.182Z"
+  }
+}

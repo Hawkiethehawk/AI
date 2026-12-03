@@ -1,0 +1,12 @@
+2026-10-12T02:17:30.121Z [info] [v=0.1.194] [persist] enabled
+2026-10-12T02:17:30.123Z [info] [v=0.1.194] [log] writing to E:\LLM-Sandbox\Codex\.scratch\billion-context-probe-20261012\runtime\state\billion-context\bili.log
+2026-10-12T02:17:30.138Z [info] [v=0.1.194] [conn] keepAliveTimeout=5000ms clientErrorBackstop=30000ms
+2026-10-12T02:17:30.240Z [info] [v=0.1.194] acp-proxy v0.1.194 listening on http://127.0.0.1:51861 — web UI: http://127.0.0.1:51861/__bili/ — zero-config: prefix any baseURL with http://127.0.0.1:51861/bili/ — context overrides for 1 upstream URL(s)
+2026-10-12T02:17:30.274Z [info] [v=0.1.194] [window] model=local-probe source=configured native=32768 base=32768 launcher=none configured=32768 peek=none fallback=false upstream=<host:769c0043> route=<host:769c0043>
+2026-10-12T02:17:30.278Z [info] [sess=local-probe-session] [v=0.1.194] [headroom] model=local-probe: effective window 32768 -> 30720 (reserved 2048 for max output 2048, cap 0.25) — nudge/preflight judge input against 30720; the outgoing max_tokens clamp still guards the full 32768 (#2096)
+2026-10-12T02:17:30.298Z [info] [sess=local-probe-session] [v=0.1.194] [local-probe-session] processTurn: 1 msgs, renderTags=text-only, 1 text tagged, 0 tool tagged (should be 0 with text-only)
+2026-10-12T02:17:30.299Z [info] [sess=local-probe-session] [v=0.1.194] [local-probe-session] nudge idle: usage=0% (0/30720), growth=0/22500 (ref=0, interval=50000), pendingT1=0/50000 model=local-probe, reason="max compressible 0 < threshold 50000; growth 0 < floor 22500"
+2026-10-12T02:17:30.307Z [info] [sess=local-probe-session] [v=0.1.194] [local-probe-session] request: 1 msgs, inbound=124B, outbound=16.7KiB, local=36ms
+2026-10-12T02:17:30.310Z [info] [sess=local-probe-session] [v=0.1.194] [upstream-proxy] <private-host>:51860 direct (source=direct)
+2026-10-12T02:17:30.310Z [info] [sess=local-probe-session] [v=0.1.194] forward POST → http://<private-host>:51860/v1/chat/completions
+2026-10-12T02:17:30.340Z [info] [sess=local-probe-session] [v=0.1.194] [local-probe-session] [acp-usage] input=100 (no cache report)

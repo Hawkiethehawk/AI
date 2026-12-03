@@ -1,0 +1,43 @@
+{
+  "host": "vpshk",
+  "stateDir": "/home/ubuntu/.local/state/agent-updater",
+  "workDir": "/home/ubuntu/.local/share/agent-updater",
+  "maxRunSeconds": 1680,
+  "notification": {"mode":"local"},
+  "env": {
+    "CI": "true",
+    "NO_COLOR": "1",
+    "PATH": "/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin",
+    "npm_config_prefix": "/home/ubuntu/.local",
+    "HTTP_PROXY": "http://127.0.0.1:7890",
+    "HTTPS_PROXY": "http://127.0.0.1:7890",
+    "ALL_PROXY": "http://127.0.0.1:7890",
+    "http_proxy": "http://127.0.0.1:7890",
+    "https_proxy": "http://127.0.0.1:7890",
+    "NO_PROXY": "127.0.0.1,localhost,::1",
+    "no_proxy": "127.0.0.1,localhost,::1"
+  },
+  "components": [
+    {
+      "id": "codex",
+      "preserveLaunchers": ["/home/ubuntu/.local/bin/codex"],
+      "version": {"file": "/home/ubuntu/.local/bin/codex", "args": ["--version"]},
+      "update": {"file": "/usr/bin/npm", "args": ["install", "--global", "--prefix", "/home/ubuntu/.local", "--bin-links=false", "@openai/codex@latest", "--registry=https://registry.npmjs.org/"]},
+      "timeoutSeconds": 300
+    },
+    {
+      "id": "omp",
+      "version": {"file": "/home/ubuntu/.local/bin/omp", "args": ["--version"]},
+      "update": {"file": "/home/ubuntu/.local/bin/omp", "args": ["update"], "env": {"PI_BUILD_URL": "https://build.stencil.so"}},
+      "timeoutSeconds": 300
+    },
+    {
+      "id": "agy",
+      "networkRetries": 2,
+      "version": {"file": "/home/ubuntu/.local/bin/agy", "args": ["--version"]},
+      "update": {"file": "/home/ubuntu/.local/bin/agy", "args": ["update"]},
+      "timeoutSeconds": 300
+    }
+  ],
+  "minFreeBytes": 8589934592
+}

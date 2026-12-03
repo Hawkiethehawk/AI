@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "runId": "2026-11-19T00-30-02-994Z-7988",
+  "host": "local-dsh",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-11-19",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-11-19T00:30:03.046Z",
+  "finishedAt": "2026-11-19T00:30:33.734Z",
+  "outcome": "needs-attention",
+  "components": [
+    {
+      "id": "dsh-plugins",
+      "startedAt": "2026-11-19T00:30:07.922Z",
+      "status": "needs-attention",
+      "reason": "dsh-m official registry is unavailable, stale, or not the active source; no plugins changed",
+      "detailFile": "E:\\LLM-Sandbox\\Codex\\ops\\agent-updater\\state\\dsh\\runs\\2026-11-19T00-30-02-994Z-7988\\dsh-result.json",
+      "updated": [],
+      "pendingRestart": false,
+      "issues": [
+        {
+          "name": "@kenz1117/dsh-ui-usage-billing",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "@liustack/modsearch",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "@michengai/dsh-automation",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "@michengai/dsh-btw",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "@michengai/dsh-code-review",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "@michengai/dsh-im-connect",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "@michengai/dsh-simplify",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "@michengai/dsh-skills-manager",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "@openviking/dsh-memory-plugin",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "@tt-a1i/archify-dsh",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "@wxg-prc-cpg/browser-skill-dsh-plugin",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "billion-context",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "dsh-better-reasoning-effort",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "dsh-better-sidebar",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "dsh-claude-style",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "dsh-connect-workbuddy",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "dsh-context",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "dsh-m",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        },
+        {
+          "name": "dsh-ops",
+          "status": "unverified",
+          "reason": "dsh-m inventory could not be verified"
+        }
+      ],
+      "finishedAt": "2026-11-19T00:30:31.744Z"
+    }
+  ],
+  "notification": {
+    "status": "accepted",
+    "topic": "agent-update",
+    "roundId": "2026-11-19-1",
+    "unified": {
+      "schema": 2,
+      "roundId": "2026-11-19-1",
+      "date": "2026-11-19",
+      "startedAt": "2026-11-19T00:30:00.458Z",
+      "deadline": "2026-11-19T01:00:00.458Z",
+      "closed": false,
+      "outcome": "running",
+      "groups": {
+        "local": {
+          "status": "running",
+          "runId": "2026-11-19T00-30-02-687Z-23004",
+          "outcome": "running",
+          "finishedAt": null
+        },
+        "local-dsh": {
+          "status": "completed",
+          "runId": "2026-11-19T00-30-02-994Z-7988",
+          "outcome": "needs-attention",
+          "finishedAt": "2026-11-19T00:30:33.734Z"
+        },
+        "vpshk": {
+          "status": "running",
+          "runId": "2026-11-19T00-30-00-316Z-381983",
+          "outcome": "running",
+          "finishedAt": null
+        }
+      },
+      "notices": [
+        {
+          "phase": "start",
+          "status": "sent",
+          "id": "iECfQ76HeE3B",
+          "topic": "agent-update",
+          "sentAt": 1795048200
+        },
+        {
+          "phase": "exception",
+          "status": "sent",
+          "id": "9iym4rZdwA4z",
+          "topic": "agent-update",
+          "sentAt": 1795048233
+        }
+      ],
+      "issues": [
+        "本机 DSH / dsh-plugins：dsh-m official registry is unavailable, stale, or not the active source; no plugins changed",
+        "本机 DSH / dsh-plugins / @kenz1117/dsh-ui-usage-billing：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / @liustack/modsearch：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / @michengai/dsh-automation：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / @michengai/dsh-btw：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / @michengai/dsh-code-review：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / @michengai/dsh-im-connect：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / @michengai/dsh-simplify：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / @michengai/dsh-skills-manager：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / @openviking/dsh-memory-plugin：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / @tt-a1i/archify-dsh：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / @wxg-prc-cpg/browser-skill-dsh-plugin：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / billion-context：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / dsh-better-reasoning-effort：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / dsh-better-sidebar：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / dsh-claude-style：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / dsh-connect-workbuddy：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / dsh-context：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / dsh-m：dsh-m inventory could not be verified",
+        "本机 DSH / dsh-plugins / dsh-ops：dsh-m inventory could not be verified"
+      ],
+      "warnings": [],
+      "held": []
+    }
+  }
+}

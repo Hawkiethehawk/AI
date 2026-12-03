@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "runId": "2026-10-29T02-19-33-321Z-45900",
+  "host": "local-dsh",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-10-29",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-10-29T02:19:33.347Z",
+  "finishedAt": "2026-10-29T02:19:44.779Z",
+  "outcome": "success",
+  "components": [
+    {
+      "id": "dsh-plugins",
+      "startedAt": "2026-10-29T02:19:36.279Z",
+      "status": "success",
+      "detailFile": "E:\\LLM-Sandbox\\Codex\\ops\\agent-updater\\state\\dsh\\runs\\2026-10-29T02-19-33-321Z-45900\\dsh-result.json",
+      "updated": [],
+      "pendingRestart": true,
+      "issues": [],
+      "finishedAt": "2026-10-29T02:19:43.344Z"
+    }
+  ],
+  "notification": {
+    "status": "accepted",
+    "topic": "agent-update",
+    "roundId": "2026-10-29-6",
+    "unified": {
+      "schema": 2,
+      "roundId": "2026-10-29-6",
+      "date": "2026-10-29",
+      "startedAt": "2026-10-29T02:19:35.931Z",
+      "deadline": "2026-10-29T02:49:35.931Z",
+      "finishedAt": "2026-10-29T02:19:45.655Z",
+      "closed": true,
+      "outcome": "needs-attention",
+      "groups": {
+        "local": {
+          "status": "completed",
+          "runId": "2026-10-29T00-30-03-267Z-19448",
+          "outcome": "success",
+          "finishedAt": "2026-10-29T00:31:19.115Z"
+        },
+        "local-dsh": {
+          "status": "completed",
+          "runId": "2026-10-29T02-19-33-321Z-45900",
+          "outcome": "success",
+          "finishedAt": "2026-10-29T02:19:44.779Z"
+        },
+        "vpshk": {
+          "status": "completed",
+          "runId": "2026-10-29T00-30-00-822Z-847308",
+          "outcome": "success",
+          "finishedAt": "2026-10-29T00:31:23.521Z"
+        }
+      },
+      "notices": [
+        {
+          "phase": "start",
+          "status": "sent",
+          "id": "hj4doxBJvaVp",
+          "topic": "agent-update",
+          "sentAt": 1793240376
+        },
+        {
+          "phase": "exception",
+          "status": "sent",
+          "id": "3Xo9h2nMgjm8",
+          "topic": "agent-update",
+          "sentAt": 1793240384
+        },
+        {
+          "phase": "end",
+          "status": "sent",
+          "id": "5vzAbC5OmC1b",
+          "topic": "agent-update",
+          "sentAt": 1793240386
+        }
+      ],
+      "issues": [
+        "本机 DSH / dsh-plugins：待启动验收"
+      ]
+    }
+  }
+}

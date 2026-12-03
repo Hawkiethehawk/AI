@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "runId": "2026-10-27T02-44-55-317Z-36612",
+  "host": "local-dsh",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-10-27",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-10-27T02:44:55.343Z",
+  "finishedAt": "2026-10-27T02:45:56.016Z",
+  "outcome": "success",
+  "components": [
+    {
+      "id": "dsh-plugins",
+      "startedAt": "2026-10-27T02:44:55.345Z",
+      "status": "success",
+      "detailFile": "E:\\LLM-Sandbox\\Codex\\ops\\agent-updater\\state\\dsh\\runs\\2026-10-27T02-44-55-317Z-36612\\dsh-result.json",
+      "updated": [],
+      "pendingRestart": false,
+      "lifecycle": {
+        "initial": {
+          "listeningPorts": [
+            53285,
+            53284,
+            53281,
+            9230,
+            8326
+          ],
+          "visibleWindows": 0,
+          "ready": true,
+          "hidden": true,
+          "hostPids": [
+            35392
+          ],
+          "pids": [
+            42336
+          ],
+          "running": true,
+          "action": "status"
+        },
+        "stoppingAt": "2026-10-27T02:44:59.882Z",
+        "stop": {
+          "stopped": true,
+          "processes": [
+            {
+              "pid": 42336,
+              "gracefulResult": 0,
+              "forced": false
+            }
+          ],
+          "action": "stop"
+        },
+        "restart": {
+          "pids": [
+            16556
+          ],
+          "listeningPorts": [
+            52737,
+            52736,
+            52733,
+            9230,
+            8326
+          ],
+          "action": "start",
+          "hidden": true,
+          "ready": true,
+          "running": true,
+          "visibleWindows": 0,
+          "hostPids": [
+            38076
+          ]
+        },
+        "restartedAt": "2026-10-27T02:45:55.993Z"
+      },
+      "issues": [],
+      "finishedAt": "2026-10-27T02:45:56.013Z"
+    }
+  ],
+  "notification": {
+    "status": "sent",
+    "id": "5AXCeZTsnOea",
+    "topic": "agent-update",
+    "time": 1793069157
+  }
+}

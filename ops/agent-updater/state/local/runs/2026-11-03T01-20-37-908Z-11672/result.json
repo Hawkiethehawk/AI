@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "runId": "2026-11-03T01-20-37-908Z-11672",
+  "host": "local",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "mode": "check-only",
+  "startedAt": "2026-11-03T01:20:37.955Z",
+  "finishedAt": "2026-11-03T01:20:39.429Z",
+  "outcome": "needs-attention",
+  "components": [
+    {
+      "id": "codex",
+      "startedAt": "2026-11-03T01:20:37.959Z",
+      "status": "verified",
+      "before": "0.166.0",
+      "finishedAt": "2026-11-03T01:20:38.203Z"
+    },
+    {
+      "id": "claude",
+      "startedAt": "2026-11-03T01:20:38.205Z",
+      "status": "verified",
+      "before": "2.1.316",
+      "finishedAt": "2026-11-03T01:20:38.600Z"
+    },
+    {
+      "id": "pi",
+      "startedAt": "2026-11-03T01:20:38.603Z",
+      "status": "failed",
+      "before": null,
+      "reason": "Installed version could not be verified",
+      "finishedAt": "2026-11-03T01:20:38.735Z"
+    },
+    {
+      "id": "omp",
+      "startedAt": "2026-11-03T01:20:38.737Z",
+      "status": "verified",
+      "before": "18.15.0",
+      "finishedAt": "2026-11-03T01:20:39.183Z"
+    },
+    {
+      "id": "pi-extensions",
+      "startedAt": "2026-11-03T01:20:39.185Z",
+      "status": "failed",
+      "before": null,
+      "reason": "Installed version could not be verified",
+      "finishedAt": "2026-11-03T01:20:39.306Z"
+    },
+    {
+      "id": "bili",
+      "startedAt": "2026-11-03T01:20:39.309Z",
+      "status": "verified",
+      "before": "0.1.212",
+      "finishedAt": "2026-11-03T01:20:39.425Z"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "host": "local",
+  "stateDir": "E:/LLM-Sandbox/Codex/ops/agent-updater/state/local",
+  "workDir": "E:/LLM-Sandbox/Codex/ops/agent-updater",
+  "maxRunSeconds": 1680,
+  "notification": {"mode":"ssh","target":"vpshk","remoteScript":"/home/ubuntu/.local/share/agent-updater/notify.mjs"},
+  "env": {
+    "CI": "true",
+    "NO_COLOR": "1",
+    "USERPROFILE": "C:/Users/cy",
+    "HOME": "C:/Users/cy",
+    "APPDATA": "C:/Users/cy/AppData/Roaming",
+    "LOCALAPPDATA": "C:/Users/cy/AppData/Local",
+    "npm_config_registry": "https://registry.npmjs.org/",
+    "HTTP_PROXY": "",
+    "HTTPS_PROXY": "",
+    "ALL_PROXY": ""
+  },
+  "components": [
+    {
+      "id": "codex",
+      "version": {"file": "C:/Program Files/nodejs/node.exe", "args": ["C:/Users/cy/AppData/Roaming/npm/node_modules/@openai/codex/bin/codex.js", "--version"]},
+      "update": {"file": "C:/Program Files/nodejs/node.exe", "args": ["C:/Users/cy/AppData/Roaming/npm/node_modules/npm/bin/npm-cli.js", "install", "--global", "--prefix", "C:/Users/cy/AppData/Roaming/npm", "@openai/codex@latest", "--registry=https://registry.npmjs.org/", "--strict-allow-scripts"]},
+      "timeoutSeconds": 300
+    },
+    {
+      "id": "omp",
+      "networkRetries": 2,
+      "version": {"file": "C:/Users/cy/AppData/Local/omp/omp.exe", "args": ["--version"]},
+      "update": {"file": "C:/Users/cy/AppData/Local/omp/omp.exe", "args": ["update"], "env": {"PI_BUILD_URL": "https://build.stencil.so"}},
+      "timeoutSeconds": 300
+    },
+    {
+      "id": "omp-desktop",
+      "networkRetries": 2,
+      "version": {"file": "C:/Program Files/nodejs/node.exe", "args": ["E:/LLM-Sandbox/Codex/ops/agent-updater/omp-desktop-update.mjs", "--version"]},
+      "update": {"file": "C:/Program Files/nodejs/node.exe", "args": ["E:/LLM-Sandbox/Codex/ops/agent-updater/omp-desktop-update.mjs"]},
+      "timeoutSeconds": 600
+    },
+    {
+      "id": "bili",
+      "version": {"file": "C:/Program Files/nodejs/node.exe", "args": ["-p", "require('C:/Users/cy/AppData/Roaming/npm/node_modules/billion-context/package.json').version"]},
+      "update": {"file": "C:/Program Files/nodejs/node.exe", "args": ["C:/Users/cy/AppData/Roaming/npm/node_modules/npm/bin/npm-cli.js", "install", "--global", "--prefix", "C:/Users/cy/AppData/Roaming/npm", "billion-context@latest", "--registry=https://registry.npmjs.org/", "--strict-allow-scripts"]},
+      "timeoutSeconds": 600
+    },
+    {
+      "id": "agy",
+      "networkRetries": 2,
+      "version": {"file": "C:/Users/cy/AppData/Local/agy/bin/agy.exe", "args": ["--version"]},
+      "update": {"file": "C:/Users/cy/AppData/Local/agy/bin/agy.exe", "args": ["update"]},
+      "timeoutSeconds": 300
+    },
+    {
+      "id": "magpie",
+      "networkRetries": 2,
+      "version": {"file": "C:/Users/cy/AppData/Local/Programs/magpie/magpie.com", "args": ["--version"]},
+      "update": {"file": "C:/Users/cy/AppData/Local/Programs/magpie/magpie.com", "args": ["update"]},
+      "timeoutSeconds": 600
+    },
+    {
+      "id": "agy-fast",
+      "networkRetries": 2,
+      "version": {"file": "C:/Program Files/nodejs/node.exe", "args": ["-p", "require('C:/Users/cy/.gemini/config/plugins/agy-fast/plugin.json').version"]},
+      "update": {"file": "C:/Program Files/nodejs/node.exe", "args": ["C:/Users/cy/.gemini/config/plugins/agy-fast/scripts/install.mjs", "update"]},
+      "timeoutSeconds": 180
+    },
+    {
+      "id": "agy-powertools",
+      "networkRetries": 2,
+      "version": {"file": "C:/Program Files/nodejs/node.exe", "args": ["E:/LLM-Sandbox/Codex/ops/agent-updater/agy-powertools-update.mjs", "--version"]},
+      "update": {"file": "C:/Program Files/nodejs/node.exe", "args": ["E:/LLM-Sandbox/Codex/ops/agent-updater/agy-powertools-update.mjs"]},
+      "timeoutSeconds": 240
+    },
+    {
+      "id": "agy-marketplace-plugins",
+      "networkRetries": 2,
+      "version": {"file": "C:/Program Files/nodejs/node.exe", "args": ["E:/LLM-Sandbox/Codex/ops/agent-updater/agy-marketplace-update.mjs", "--version"]},
+      "update": {"file": "C:/Program Files/nodejs/node.exe", "args": ["E:/LLM-Sandbox/Codex/ops/agent-updater/agy-marketplace-update.mjs"]},
+      "timeoutSeconds": 600
+    },
+    {
+      "id": "android-cli",
+      "networkRetries": 2,
+      "version": {"file": "D:/Android/Sdk/cmdline-tools/latest/bin/android.exe", "args": ["--version"]},
+      "update": {"file": "D:/Android/Sdk/cmdline-tools/latest/bin/android.exe", "args": ["update"]},
+      "timeoutSeconds": 300
+    },
+    {
+      "id": "chrome-devtools-mcp",
+      "networkRetries": 2,
+      "version": {"file": "C:/Program Files/nodejs/node.exe", "args": ["-p", "require('C:/Users/cy/AppData/Roaming/npm/node_modules/chrome-devtools-mcp/package.json').version"]},
+      "update": {"file": "C:/Program Files/nodejs/node.exe", "args": ["C:/Users/cy/AppData/Roaming/npm/node_modules/npm/bin/npm-cli.js", "install", "--global", "--prefix", "C:/Users/cy/AppData/Roaming/npm", "chrome-devtools-mcp@latest", "--registry=https://registry.npmjs.org/", "--strict-allow-scripts"]},
+      "timeoutSeconds": 300
+    },
+    {
+      "id": "coderabbit-cli",
+      "networkRetries": 2,
+      "version": {"file": "C:/Users/cy/AppData/Local/Programs/coderabbit/coderabbit.exe", "args": ["--version"]},
+      "update": {"file": "C:/Users/cy/AppData/Local/Programs/coderabbit/coderabbit.exe", "args": ["update"]},
+      "timeoutSeconds": 300
+    }
+  ]
+}

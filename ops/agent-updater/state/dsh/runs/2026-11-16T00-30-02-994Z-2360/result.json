@@ -1,0 +1,258 @@
+{
+  "schema": 1,
+  "runId": "2026-11-16T00-30-02-994Z-2360",
+  "host": "local-dsh",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-11-16",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-11-16T00:30:03.038Z",
+  "finishedAt": "2026-11-16T00:31:23.506Z",
+  "outcome": "needs-attention",
+  "components": [
+    {
+      "id": "dsh-plugins",
+      "startedAt": "2026-11-16T00:30:06.849Z",
+      "status": "needs-attention",
+      "detailFile": "E:\\LLM-Sandbox\\Codex\\ops\\agent-updater\\state\\dsh\\runs\\2026-11-16T00-30-02-994Z-2360\\dsh-result.json",
+      "updated": [],
+      "pendingRestart": false,
+      "lifecycle": {
+        "initial": {
+          "hostPids": [
+            41996
+          ],
+          "action": "status",
+          "visibleWindows": 0,
+          "listeningPorts": [
+            62110,
+            62109,
+            62106,
+            9230
+          ],
+          "pids": [
+            6024
+          ],
+          "ready": true,
+          "hidden": true,
+          "running": true
+        },
+        "stoppingAt": "2026-11-16T00:30:15.076Z",
+        "stop": {
+          "action": "stop",
+          "processes": [
+            {
+              "gracefulResult": 0,
+              "pid": 6024,
+              "forced": false
+            }
+          ],
+          "stopped": true
+        },
+        "restart": {
+          "action": "start",
+          "pids": [
+            44996,
+            4872
+          ],
+          "running": true,
+          "visibleWindows": 0,
+          "listeningPorts": [
+            57585,
+            57584,
+            57581
+          ],
+          "hidden": true,
+          "hostPids": [
+            50556
+          ],
+          "ready": true
+        },
+        "restartedAt": "2026-11-16T00:31:14.161Z"
+      },
+      "issues": [
+        {
+          "name": "@kenz1117/dsh-ui-usage-billing",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "@liustack/modsearch",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "@michengai/dsh-agency-agents",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "@michengai/dsh-automation",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "@michengai/dsh-btw",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "@michengai/dsh-code-review",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "@michengai/dsh-im-connect",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "@michengai/dsh-pua",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "@michengai/dsh-simplify",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "@michengai/dsh-skills-manager",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "@openviking/dsh-memory-plugin",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "@tt-a1i/archify-dsh",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "@wxg-prc-cpg/browser-skill-dsh-plugin",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "billion-context",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "dsh-better-reasoning-effort",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "dsh-better-sidebar",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "dsh-claude-style",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "dsh-connect-workbuddy",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "dsh-context",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "dsh-ops",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        },
+        {
+          "name": "dsh-m",
+          "status": "unverified",
+          "reason": "dsh-m did not verify a stable exact npm version"
+        }
+      ],
+      "finishedAt": "2026-11-16T00:31:21.568Z"
+    }
+  ],
+  "notification": {
+    "status": "accepted",
+    "topic": "agent-update",
+    "roundId": "2026-11-16-1",
+    "unified": {
+      "schema": 2,
+      "roundId": "2026-11-16-1",
+      "date": "2026-11-16",
+      "startedAt": "2026-11-16T00:30:00.771Z",
+      "deadline": "2026-11-16T01:00:00.771Z",
+      "closed": false,
+      "outcome": "running",
+      "groups": {
+        "local": {
+          "status": "running",
+          "runId": "2026-11-16T00-30-02-828Z-40916",
+          "outcome": "running",
+          "finishedAt": null
+        },
+        "local-dsh": {
+          "status": "completed",
+          "runId": "2026-11-16T00-30-02-994Z-2360",
+          "outcome": "needs-attention",
+          "finishedAt": "2026-11-16T00:31:23.506Z"
+        },
+        "vpshk": {
+          "status": "running",
+          "runId": "2026-11-16T00-30-00-641Z-2464126",
+          "outcome": "running",
+          "finishedAt": null
+        }
+      },
+      "notices": [
+        {
+          "phase": "start",
+          "status": "sent",
+          "id": "qUzd9dovi1eP",
+          "topic": "agent-update",
+          "sentAt": 1794789000
+        },
+        {
+          "phase": "exception",
+          "status": "sent",
+          "id": "LuJfQDfYe8xZ",
+          "topic": "agent-update",
+          "sentAt": 1794789035
+        }
+      ],
+      "issues": [
+        "本机 DSH / dsh-plugins：needs-attention",
+        "本机 DSH / @kenz1117/dsh-ui-usage-billing：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @liustack/modsearch：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-agency-agents：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-automation：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-btw：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-code-review：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-im-connect：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-pua：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-simplify：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-skills-manager：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @openviking/dsh-memory-plugin：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @tt-a1i/archify-dsh：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @wxg-prc-cpg/browser-skill-dsh-plugin：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / billion-context：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-better-reasoning-effort：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-better-sidebar：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-claude-style：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-connect-workbuddy：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-context：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-ops：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-m：dsh-m did not verify a stable exact npm version",
+        "云服务器 / dsh-web-plugins：DSH command failed"
+      ]
+    }
+  }
+}

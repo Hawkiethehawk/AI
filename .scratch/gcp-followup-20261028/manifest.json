@@ -1,0 +1,18 @@
+{
+  "hashes": {
+    "main.py": "fc8c8739a2f94d6abd3a95646c5dcbd7c0f02f87739a672b990769d6a039785c",
+    "_conf_schema.json": "9392ac1e79ca2a507e8ec8bbc11027601d36767816e1a5c745990045cc2ab6c6",
+    "utils/decision_ai.py": "f2dc9368f15357178810afee6f90f9f9384b123c112648cc67b979a4be24a0a3",
+    "utils/followup_manager.py": "0a52124c3ad1f98ff761a445defa76652e833d128a20e7447a7acb842efee5be",
+    "runtime_check.py": "ffe8e52367f0f8efe53ebdaddf5498f20dc5d6d6e2608078248eb79acb1c9f04",
+    "tests/test_followup.py": "d6c881d6dbdad72a0dd4155890c4dabc61e67e0d535a63b040677a6bcfe47770"
+  },
+  "tests_passed": 32,
+  "runtime_cases_passed": 6,
+  "runtime_files": [
+    "main.py",
+    "_conf_schema.json",
+    "utils/decision_ai.py",
+    "utils/followup_manager.py"
+  ]
+}

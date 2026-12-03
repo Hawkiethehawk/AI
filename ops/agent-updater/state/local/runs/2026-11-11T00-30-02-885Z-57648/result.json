@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "runId": "2026-11-11T00-30-02-885Z-57648",
+  "host": "local",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-11-11",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-11-11T00:30:02.922Z",
+  "finishedAt": "2026-11-11T00:32:42.672Z",
+  "outcome": "success",
+  "components": [
+    {
+      "id": "codex",
+      "startedAt": "2026-11-11T00:30:09.620Z",
+      "status": "updated",
+      "before": "0.167.0",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.167.1",
+      "finishedAt": "2026-11-11T00:30:31.546Z"
+    },
+    {
+      "id": "omp",
+      "startedAt": "2026-11-11T00:30:31.550Z",
+      "status": "updated",
+      "before": "18.18.6",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "18.18.7",
+      "finishedAt": "2026-11-11T00:30:54.641Z"
+    },
+    {
+      "id": "bili",
+      "startedAt": "2026-11-11T00:30:54.651Z",
+      "status": "unchanged",
+      "before": "0.1.213",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.1.213",
+      "finishedAt": "2026-11-11T00:32:42.668Z"
+    }
+  ],
+  "notification": {
+    "status": "accepted",
+    "topic": "agent-update",
+    "roundId": "2026-11-11-1",
+    "unified": {
+      "schema": 2,
+      "roundId": "2026-11-11-1",
+      "date": "2026-11-11",
+      "startedAt": "2026-11-11T00:30:00.653Z",
+      "deadline": "2026-11-11T01:00:00.653Z",
+      "closed": false,
+      "outcome": "running",
+      "groups": {
+        "local": {
+          "status": "completed",
+          "runId": "2026-11-11T00-30-02-885Z-57648",
+          "outcome": "success",
+          "finishedAt": "2026-11-11T00:32:42.672Z"
+        },
+        "local-dsh": {
+          "status": "running",
+          "runId": "2026-11-11T00-30-03-107Z-3088",
+          "outcome": "running",
+          "finishedAt": null
+        },
+        "vpshk": {
+          "status": "completed",
+          "runId": "2026-11-11T00-30-00-528Z-3047473",
+          "outcome": "success",
+          "finishedAt": "2026-11-11T00:30:48.995Z"
+        }
+      },
+      "notices": [
+        {
+          "phase": "start",
+          "status": "sent",
+          "id": "z0zHH1Ad1nb5",
+          "topic": "agent-update",
+          "sentAt": 1794357000
+        }
+      ],
+      "issues": []
+    }
+  }
+}

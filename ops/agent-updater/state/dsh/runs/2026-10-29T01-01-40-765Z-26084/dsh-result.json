@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "profile": "desktop",
+  "mode": "apply",
+  "startedAt": "2026-10-29T01:01:43.745Z",
+  "finishedAt": "2026-10-29T01:06:42.920Z",
+  "outcome": "needs-attention",
+  "pendingRestart": false,
+  "plugins": [
+    {
+      "name": "@liustack/modsearch",
+      "source": "5.10.11",
+      "before": "5.10.11",
+      "status": "unchanged",
+      "target": "5.10.11",
+      "finishedAt": "2026-10-29T01:01:51.138Z"
+    },
+    {
+      "name": "@michengai/dsh-agency-agents",
+      "source": "1.2.18",
+      "before": "1.2.18",
+      "status": "unchanged",
+      "target": "1.2.18",
+      "finishedAt": "2026-10-29T01:01:51.953Z"
+    },
+    {
+      "name": "@michengai/dsh-automation",
+      "source": "1.0.13",
+      "before": "1.0.13",
+      "status": "unchanged",
+      "target": "1.0.13",
+      "finishedAt": "2026-10-29T01:02:11.325Z"
+    },
+    {
+      "name": "@michengai/dsh-btw",
+      "source": "1.1.1",
+      "before": "1.1.1",
+      "status": "unchanged",
+      "target": "1.1.1",
+      "finishedAt": "2026-10-29T01:02:12.927Z"
+    },
+    {
+      "name": "@michengai/dsh-code-review",
+      "source": "1.0.4",
+      "before": "1.0.4",
+      "status": "unchanged",
+      "target": "1.0.4",
+      "finishedAt": "2026-10-29T01:02:15.505Z"
+    },
+    {
+      "name": "@michengai/dsh-im-connect",
+      "source": "1.0.19",
+      "before": "1.0.19",
+      "status": "unchanged",
+      "target": "1.0.19",
+      "finishedAt": "2026-10-29T01:02:17.856Z"
+    },
+    {
+      "name": "@michengai/dsh-pua",
+      "source": "1.0.5",
+      "before": "1.0.5",
+      "status": "unchanged",
+      "target": "1.0.5",
+      "finishedAt": "2026-10-29T01:02:20.576Z"
+    },
+    {
+      "name": "@michengai/dsh-simplify",
+      "source": "1.0.5",
+      "before": "1.0.5",
+      "status": "unchanged",
+      "target": "1.0.5",
+      "finishedAt": "2026-10-29T01:02:23.565Z"
+    },
+    {
+      "name": "@michengai/dsh-skills-manager",
+      "source": "1.2.21",
+      "before": "1.2.21",
+      "status": "unchanged",
+      "target": "1.2.21",
+      "finishedAt": "2026-10-29T01:02:40.969Z"
+    },
+    {
+      "name": "@openviking/dsh-memory-plugin",
+      "source": "0.5.31",
+      "before": "0.5.31",
+      "status": "unchanged",
+      "target": "0.5.31",
+      "finishedAt": "2026-10-29T01:02:43.141Z"
+    },
+    {
+      "name": "@tt-a1i/archify-dsh",
+      "source": "1.0.0",
+      "before": "1.0.0",
+      "status": "unchanged",
+      "target": "1.0.0",
+      "finishedAt": "2026-10-29T01:02:45.368Z"
+    },
+    {
+      "name": "@wxg-prc-cpg/browser-skill-dsh-plugin",
+      "source": "0.3.3",
+      "before": "0.3.3",
+      "status": "unchanged",
+      "target": "0.3.3",
+      "finishedAt": "2026-10-29T01:02:48.987Z"
+    },
+    {
+      "name": "billion-context",
+      "source": "0.1.209",
+      "before": "0.1.208",
+      "status": "unverified",
+      "reason": "npm metadata lookup failed: npm warn Unknown user config \"allow-scripts\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n",
+      "finishedAt": "2026-10-29T01:03:30.157Z"
+    },
+    {
+      "name": "dsh-better-reasoning-effort",
+      "source": "0.5.4",
+      "before": "0.5.4",
+      "status": "unchanged",
+      "target": "0.5.4",
+      "finishedAt": "2026-10-29T01:03:37.671Z"
+    },
+    {
+      "name": "dsh-better-sidebar",
+      "source": "0.28.2",
+      "before": "0.28.2",
+      "status": "unchanged",
+      "target": "0.28.2",
+      "finishedAt": "2026-10-29T01:03:40.557Z"
+    },
+    {
+      "name": "dsh-claude-style",
+      "source": "0.19.5",
+      "before": "0.19.5",
+      "status": "unchanged",
+      "target": "0.19.5",
+      "finishedAt": "2026-10-29T01:03:46.287Z"
+    },
+    {
+      "name": "dsh-connect-workbuddy",
+      "source": "5.12.3",
+      "before": "5.12.3",
+      "status": "unverified",
+      "reason": "npm metadata lookup failed:  error network\nnpm error network If you are behind a proxy, please make sure that the 'proxy' config is set properly.  See: 'npm help config'\n{\n  \"error\": {\n    \"code\": \"ECONNRESET\",\n    \"summary\": \"Invalid response body while trying to fetch https://mirrors.cloud.tencent.com/npm/dsh-connect-workbuddy: aborted\",\n    \"detail\": \"This is a problem related to network connectivity.\\nIn most cases you are behind a proxy or have bad network settings.\\n\\nIf you are behind a proxy, please make sure that the 'proxy' config is set properly.  See: 'npm help config'\"\n  }\n}\nnpm error A complete log of this run can be found in: C:\\Users\\cy\\AppData\\Local\\npm-cache\\_logs\\2026-10-29T01_03_46_483Z-debug-0.log\n",
+      "finishedAt": "2026-10-29T01:04:04.905Z"
+    },
+    {
+      "name": "dsh-context",
+      "source": "0.77.0",
+      "before": "0.77.0",
+      "status": "failed",
+      "target": "0.78.0",
+      "restoreSpec": "dsh-context@0.77.0",
+      "exitCode": 1,
+      "after": "0.78.0",
+      "reason": "Package operation timed out; inspect state before retry",
+      "outputTail": "\n[WARN] Request took 16212ms: https://mirrors.cloud.tencent.com/npm/@deepseek-ai%2Fcosmokit\n[WARN] Request took 16848ms: https://mirrors.cloud.tencent.com/npm/@codemirror%2Flang-cpp\n[WARN] Request took 16904ms: https://mirrors.cloud.tencent.com/npm/@lezer%2Fgo\n[WARN] GET https://mirrors.cloud.tencent.com/npm/billion-context/-/billion-context-0.1.209.tgz error (UND_ERR_SOCKET). Will retry in 10 seconds. 2 retries left.\n[WARN] Request took 19126ms: https://mirrors.cloud.tencent.com/npm/@jimp%2Fplugin-print\n[WARN] Request took 19416ms: https://mirrors.cloud.tencent.com/npm/@codemirror%2Fcommands\n[WARN] GET https://mirrors.cloud.tencent.com/npm/@types%2Fd3-color error (554). Will retry in 10 seconds. 2 retries left.\n[WARN] Request took 18699ms: https://mirrors.cloud.tencent.com/npm/@protobufjs%2Feventemitter\n[WARN] Request took 21309ms: https://mirrors.cloud.tencent.com/npm/@jimp%2Fplugin-threshold\n[WARN] Request took 18064ms: https://mirrors.cloud.tencent.com/npm/@types%2Fd3-interpolate\n[WARN] GET https://mirrors.cloud.tencent.com/npm/@jimp%2Fplugin-circle error (UND_ERR_SOCKET). Will retry in 10 seconds. 2 retries left.\n[WARN] Request took 18105ms: https://mirrors.cloud.tencent.com/npm/await-to-js\n[WARN] Request took 19923ms: https://mirrors.cloud.tencent.com/npm/@types%2Fd3-time\n[WARN] GET https://mirrors.cloud.tencent.com/npm/@types%2Fd3-selection error (522). Will retry in 1 minute. 1 retries left.\n[WARN] Request took 19858ms: https://mirrors.cloud.tencent.com/npm/aws-ssl-profiles\n[WARN] Request took 20629ms: https://mirrors.cloud.tencent.com/npm/agent-base\n[WARN] Request took 21670ms: https://mirrors.cloud.tencent.com/npm/@types%2Fnode\n[WARN] GET https://mirrors.cloud.tencent.com/npm/@lezer%2Fjavascript error (UND_ERR_SOCKET). Will retry in 10 seconds. 2 retries left.\n[WARN] Request took 27541ms: https://mirrors.cloud.tencent.com/npm/@types%2Fd3-color\n[WARN] GET https://mirrors.cloud.tencent.com/npm/billion-context/-/billion-context-0.1.209.tgz error (UND_ERR_SOCKET). Will retry in 1 minute. 1 retries left.\n[WARN] Request took 85867ms: https://mirrors.cloud.tencent.com/npm/@types%2Fd3-selection\n✓ Lockfile passes supply-chain policies (357 entries in 1m 29.8s)\n",
+      "splitState": true,
+      "finishedAt": "2026-10-29T01:06:12.853Z"
+    }
+  ],
+  "desktopRunning": true,
+  "lifecycle": {
+    "initial": {
+      "hidden": true,
+      "pids": [
+        25456
+      ],
+      "visibleWindows": 0,
+      "action": "status",
+      "ready": true,
+      "listeningPorts": [
+        57159,
+        57158,
+        57155,
+        9230,
+        8326
+      ],
+      "hostPids": [
+        5772
+      ],
+      "running": true
+    },
+    "stoppingAt": "2026-10-29T01:01:47.680Z",
+    "stop": {
+      "stopped": true,
+      "action": "stop",
+      "processes": [
+        {
+          "pid": 25456,
+          "gracefulResult": 0,
+          "forced": false
+        }
+      ]
+    },
+    "restart": {
+      "running": true,
+      "action": "start",
+      "pids": [
+        33552
+      ],
+      "listeningPorts": [
+        60354,
+        60353,
+        60350,
+        9230,
+        8326
+      ],
+      "hidden": true,
+      "hostPids": [
+        21812
+      ],
+      "ready": true,
+      "visibleWindows": 0
+    },
+    "restartedAt": "2026-10-29T01:06:42.920Z"
+  }
+}

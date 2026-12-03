@@ -1,0 +1,573 @@
+{
+  "local": {
+    "host": "local",
+    "inspectedAt": "2026-10-29T02:20:13.2Z",
+    "today": "2026-10-29",
+    "timezone": "Asia/Shanghai",
+    "apply": {
+      "runId": "2026-10-29T00-30-03-267Z-19448",
+      "date": "2026-10-29",
+      "mode": "apply",
+      "startedAt": "2026-10-29T00:30:03.368Z",
+      "finishedAt": "2026-10-29T00:31:19.115Z",
+      "outcome": "success",
+      "currentDay": true
+    },
+    "validation": {
+      "runId": "2026-10-27T02-18-51-619Z-20620",
+      "date": "2026-10-27",
+      "mode": "check-only",
+      "outcome": "success"
+    },
+    "updaterRunning": false,
+    "components": [
+      {
+        "id": "codex",
+        "status": "unchanged",
+        "before": "0.165.0",
+        "after": "0.165.0",
+        "currentVersion": "0.165.0",
+        "versionVerified": true,
+        "matchesRecordedVersion": true
+      },
+      {
+        "id": "claude",
+        "status": "unchanged",
+        "before": "2.1.312",
+        "after": "2.1.312",
+        "currentVersion": "2.1.312",
+        "versionVerified": true,
+        "matchesRecordedVersion": true
+      },
+      {
+        "id": "pi",
+        "status": "unchanged",
+        "before": "1.4.0",
+        "after": "1.4.0",
+        "currentVersion": "1.4.0",
+        "versionVerified": true,
+        "matchesRecordedVersion": true
+      },
+      {
+        "id": "omp",
+        "status": "updated",
+        "before": "18.13.2",
+        "after": "18.13.3",
+        "currentVersion": "18.13.3",
+        "versionVerified": true,
+        "matchesRecordedVersion": true
+      },
+      {
+        "id": "pi-extensions",
+        "status": "updated-or-current",
+        "before": "1.4.0",
+        "after": "1.4.0",
+        "currentVersion": "1.4.0",
+        "versionVerified": true,
+        "matchesRecordedVersion": true
+      }
+    ],
+    "notification": {
+      "status": "accepted",
+      "topic": "agent-update",
+      "roundId": "2026-10-29-1",
+      "unified": {
+        "schema": 2,
+        "roundId": "2026-10-29-1",
+        "date": "2026-10-29",
+        "startedAt": "2026-10-29T00:30:01.131Z",
+        "deadline": "2026-10-29T01:00:01.131Z",
+        "closed": false,
+        "outcome": "running",
+        "groups": {
+          "local": {
+            "status": "completed",
+            "runId": "2026-10-29T00-30-03-267Z-19448",
+            "outcome": "success",
+            "finishedAt": "2026-10-29T00:31:19.115Z"
+          },
+          "local-dsh": {
+            "status": "running",
+            "runId": "2026-10-29T00-30-03-284Z-27004",
+            "outcome": "running",
+            "finishedAt": null
+          },
+          "vpshk": {
+            "status": "running",
+            "runId": "2026-10-29T00-30-00-822Z-847308",
+            "outcome": "running",
+            "finishedAt": null
+          }
+        },
+        "notices": [
+          {
+            "phase": "start",
+            "status": "sent",
+            "id": "twtWgefkTlBV",
+            "topic": "agent-update",
+            "sentAt": 1793233801
+          }
+        ],
+        "issues": []
+      }
+    },
+    "unifiedNotification": null,
+    "dsh": {
+      "host": "local-dsh",
+      "inspectedAt": "2026-10-29T02:20:14.871Z",
+      "today": "2026-10-29",
+      "timezone": "Asia/Shanghai",
+      "apply": {
+        "runId": "2026-10-29T02-19-33-321Z-45900",
+        "date": "2026-10-29",
+        "mode": "apply",
+        "startedAt": "2026-10-29T02:19:33.347Z",
+        "finishedAt": "2026-10-29T02:19:44.779Z",
+        "outcome": "success",
+        "currentDay": true
+      },
+      "validation": {
+        "runId": "2026-10-29T01-27-18-029Z-26540",
+        "date": "2026-10-29",
+        "mode": "check-only",
+        "outcome": "needs-attention"
+      },
+      "updaterRunning": false,
+      "components": [
+        {
+          "id": "dsh-plugins",
+          "status": "success",
+          "pendingRestart": true,
+          "lifecycle": null,
+          "currentDesktop": {
+            "visibleWindows": 0,
+            "ready": false,
+            "action": "status",
+            "running": false,
+            "pids": [
+              null
+            ],
+            "hidden": true,
+            "listeningPorts": [],
+            "hostPids": [
+              null
+            ]
+          },
+          "plugins": [
+            {
+              "name": "@liustack/modsearch",
+              "status": "unchanged",
+              "before": "5.10.11",
+              "current": "5.10.11",
+              "splitState": false
+            },
+            {
+              "name": "@michengai/dsh-agency-agents",
+              "status": "unchanged",
+              "before": "1.2.18",
+              "current": "1.2.18",
+              "splitState": false
+            },
+            {
+              "name": "@michengai/dsh-automation",
+              "status": "unchanged",
+              "before": "1.0.13",
+              "current": "1.0.13",
+              "splitState": false
+            },
+            {
+              "name": "@michengai/dsh-btw",
+              "status": "unchanged",
+              "before": "1.1.1",
+              "current": "1.1.1",
+              "splitState": false
+            },
+            {
+              "name": "@michengai/dsh-code-review",
+              "status": "unchanged",
+              "before": "1.0.4",
+              "current": "1.0.4",
+              "splitState": false
+            },
+            {
+              "name": "@michengai/dsh-im-connect",
+              "status": "unchanged",
+              "before": "1.0.20",
+              "current": "1.0.20",
+              "splitState": false
+            },
+            {
+              "name": "@michengai/dsh-pua",
+              "status": "unchanged",
+              "before": "1.0.5",
+              "current": "1.0.5",
+              "splitState": false
+            },
+            {
+              "name": "@michengai/dsh-simplify",
+              "status": "unchanged",
+              "before": "1.0.5",
+              "current": "1.0.5",
+              "splitState": false
+            },
+            {
+              "name": "@michengai/dsh-skills-manager",
+              "status": "unchanged",
+              "before": "1.2.21",
+              "current": "1.2.21",
+              "splitState": false
+            },
+            {
+              "name": "@openviking/dsh-memory-plugin",
+              "status": "unchanged",
+              "before": "0.5.31",
+              "current": "0.5.31",
+              "splitState": false
+            },
+            {
+              "name": "@tt-a1i/archify-dsh",
+              "status": "unchanged",
+              "before": "1.0.0",
+              "current": "1.0.0",
+              "splitState": false
+            },
+            {
+              "name": "@wxg-prc-cpg/browser-skill-dsh-plugin",
+              "status": "unchanged",
+              "before": "0.3.3",
+              "current": "0.3.3",
+              "splitState": false
+            },
+            {
+              "name": "dsh-better-reasoning-effort",
+              "status": "unchanged",
+              "before": "0.5.4",
+              "current": "0.5.4",
+              "splitState": false
+            },
+            {
+              "name": "dsh-better-sidebar",
+              "status": "unchanged",
+              "before": "0.28.2",
+              "current": "0.28.2",
+              "splitState": false
+            },
+            {
+              "name": "dsh-claude-style",
+              "status": "unchanged",
+              "before": "0.19.5",
+              "current": "0.19.5",
+              "splitState": false
+            },
+            {
+              "name": "dsh-connect-workbuddy",
+              "status": "unchanged",
+              "before": "5.13.1",
+              "current": "5.13.1",
+              "splitState": false
+            },
+            {
+              "name": "dsh-context",
+              "status": "unchanged",
+              "before": "0.78.0",
+              "current": "0.78.0",
+              "splitState": false
+            },
+            {
+              "name": "dsh-ops",
+              "status": "unchanged",
+              "before": "0.4.4",
+              "current": "0.4.4",
+              "splitState": false
+            },
+            {
+              "name": "dsh-our-free-model",
+              "status": "unchanged",
+              "before": "2.7.2",
+              "current": "2.7.2",
+              "splitState": false
+            },
+            {
+              "name": "dsh-report-discipline",
+              "status": "local-kept",
+              "before": "0.3.0",
+              "current": "0.3.0",
+              "splitState": false
+            },
+            {
+              "name": "dsh-utools-mcp",
+              "status": "local-kept",
+              "before": "0.1.0",
+              "current": "0.1.0",
+              "splitState": false
+            },
+            {
+              "name": "dsh-m",
+              "status": "unchanged",
+              "before": "0.10.25",
+              "current": "0.10.25",
+              "splitState": false
+            }
+          ]
+        }
+      ],
+      "notification": {
+        "status": "accepted",
+        "topic": "agent-update",
+        "roundId": "2026-10-29-6",
+        "unified": {
+          "schema": 2,
+          "roundId": "2026-10-29-6",
+          "date": "2026-10-29",
+          "startedAt": "2026-10-29T02:19:35.931Z",
+          "deadline": "2026-10-29T02:49:35.931Z",
+          "finishedAt": "2026-10-29T02:19:45.655Z",
+          "closed": true,
+          "outcome": "needs-attention",
+          "groups": {
+            "local": {
+              "status": "completed",
+              "runId": "2026-10-29T00-30-03-267Z-19448",
+              "outcome": "success",
+              "finishedAt": "2026-10-29T00:31:19.115Z"
+            },
+            "local-dsh": {
+              "status": "completed",
+              "runId": "2026-10-29T02-19-33-321Z-45900",
+              "outcome": "success",
+              "finishedAt": "2026-10-29T02:19:44.779Z"
+            },
+            "vpshk": {
+              "status": "completed",
+              "runId": "2026-10-29T00-30-00-822Z-847308",
+              "outcome": "success",
+              "finishedAt": "2026-10-29T00:31:23.521Z"
+            }
+          },
+          "notices": [
+            {
+              "phase": "start",
+              "status": "sent",
+              "id": "hj4doxBJvaVp",
+              "topic": "agent-update",
+              "sentAt": 1793240376
+            },
+            {
+              "phase": "exception",
+              "status": "sent",
+              "id": "3Xo9h2nMgjm8",
+              "topic": "agent-update",
+              "sentAt": 1793240384
+            },
+            {
+              "phase": "end",
+              "status": "sent",
+              "id": "5vzAbC5OmC1b",
+              "topic": "agent-update",
+              "sentAt": 1793240386
+            }
+          ],
+          "issues": [
+            "本机 DSH / dsh-plugins：待启动验收"
+          ]
+        }
+      },
+      "unifiedNotification": null,
+      "scheduler": {
+        "restartPolicy": "stop-update-restart-hidden",
+        "state": "Ready",
+        "lastResult": 1,
+        "checkOnly": false,
+        "name": "Agent Tools DSH Update",
+        "enabled": true,
+        "requiresLogin": true,
+        "lastRun": "2026-10-29T08:30:01+08:00",
+        "startBoundary": "2026-10-28T08:30:00+08:00",
+        "nextRun": "2026-10-30T08:30:00+08:00"
+      }
+    },
+    "scheduler": {
+      "state": "Ready",
+      "lastResult": 0,
+      "checkOnly": false,
+      "name": "Agent Tools Daily Update",
+      "enabled": true,
+      "requiresLogin": true,
+      "lastRun": "2026-10-29T08:30:01+08:00",
+      "startBoundary": "2026-10-28T08:30:00+08:00",
+      "nextRun": "2026-10-30T08:30:00+08:00"
+    }
+  },
+  "cloud": {
+    "host": "vpshk",
+    "inspectedAt": "2026-10-29T02:20:22.457Z",
+    "today": "2026-10-29",
+    "timezone": "Asia/Shanghai",
+    "apply": {
+      "runId": "2026-10-29T00-30-00-822Z-847308",
+      "date": "2026-10-29",
+      "mode": "apply",
+      "startedAt": "2026-10-29T00:30:01.123Z",
+      "finishedAt": "2026-10-29T00:31:23.521Z",
+      "outcome": "success",
+      "currentDay": true
+    },
+    "validation": {
+      "runId": "2026-10-27T02-14-02-534Z-4007083",
+      "date": "2026-10-27",
+      "mode": "check-only",
+      "outcome": "success"
+    },
+    "updaterRunning": false,
+    "components": [
+      {
+        "id": "codex",
+        "status": "unchanged",
+        "before": "0.165.0",
+        "after": "0.165.0",
+        "currentVersion": "0.165.0",
+        "versionVerified": true,
+        "matchesRecordedVersion": true
+      },
+      {
+        "id": "pi",
+        "status": "unchanged",
+        "before": "1.4.0",
+        "after": "1.4.0",
+        "currentVersion": "1.4.0",
+        "versionVerified": true,
+        "matchesRecordedVersion": true
+      },
+      {
+        "id": "omp",
+        "status": "updated",
+        "before": "18.13.2",
+        "after": "18.13.3",
+        "currentVersion": "18.13.3",
+        "versionVerified": true,
+        "matchesRecordedVersion": true
+      },
+      {
+        "id": "pi-extensions",
+        "status": "updated-or-current",
+        "before": "1.4.0",
+        "after": "1.4.0",
+        "currentVersion": "1.4.0",
+        "versionVerified": true,
+        "matchesRecordedVersion": true
+      }
+    ],
+    "notification": {
+      "status": "accepted",
+      "topic": "agent-update",
+      "roundId": "2026-10-29-1",
+      "unified": {
+        "schema": 2,
+        "roundId": "2026-10-29-1",
+        "date": "2026-10-29",
+        "startedAt": "2026-10-29T00:30:01.131Z",
+        "deadline": "2026-10-29T01:00:01.131Z",
+        "closed": false,
+        "outcome": "running",
+        "groups": {
+          "local": {
+            "status": "completed",
+            "runId": "2026-10-29T00-30-03-267Z-19448",
+            "outcome": "success",
+            "finishedAt": "2026-10-29T00:31:19.115Z"
+          },
+          "local-dsh": {
+            "status": "running",
+            "runId": "2026-10-29T00-30-03-284Z-27004",
+            "outcome": "running",
+            "finishedAt": null
+          },
+          "vpshk": {
+            "status": "completed",
+            "runId": "2026-10-29T00-30-00-822Z-847308",
+            "outcome": "success",
+            "finishedAt": "2026-10-29T00:31:23.521Z"
+          }
+        },
+        "notices": [
+          {
+            "phase": "start",
+            "status": "sent",
+            "id": "twtWgefkTlBV",
+            "topic": "agent-update",
+            "sentAt": 1793233801
+          }
+        ],
+        "issues": []
+      }
+    },
+    "unifiedNotification": {
+      "schema": 2,
+      "roundId": "2026-10-29-6",
+      "date": "2026-10-29",
+      "startedAt": "2026-10-29T02:19:35.931Z",
+      "deadline": "2026-10-29T02:49:35.931Z",
+      "finishedAt": "2026-10-29T02:19:45.655Z",
+      "closed": true,
+      "outcome": "needs-attention",
+      "groups": {
+        "local": {
+          "status": "completed",
+          "runId": "2026-10-29T00-30-03-267Z-19448",
+          "outcome": "success",
+          "finishedAt": "2026-10-29T00:31:19.115Z"
+        },
+        "local-dsh": {
+          "status": "completed",
+          "runId": "2026-10-29T02-19-33-321Z-45900",
+          "outcome": "success",
+          "finishedAt": "2026-10-29T02:19:44.779Z"
+        },
+        "vpshk": {
+          "status": "completed",
+          "runId": "2026-10-29T00-30-00-822Z-847308",
+          "outcome": "success",
+          "finishedAt": "2026-10-29T00:31:23.521Z"
+        }
+      },
+      "notices": [
+        {
+          "phase": "start",
+          "status": "sent",
+          "id": "hj4doxBJvaVp",
+          "topic": "agent-update",
+          "sentAt": 1793240376
+        },
+        {
+          "phase": "exception",
+          "status": "sent",
+          "id": "3Xo9h2nMgjm8",
+          "topic": "agent-update",
+          "sentAt": 1793240384
+        },
+        {
+          "phase": "end",
+          "status": "sent",
+          "id": "5vzAbC5OmC1b",
+          "topic": "agent-update",
+          "sentAt": 1793240386
+        }
+      ],
+      "issues": [
+        "本机 DSH / dsh-plugins：待启动验收"
+      ]
+    },
+    "scheduler": {
+      "verified": true,
+      "NextElapseUSecRealtime": "Fri 2026-10-30 08:30:00 CST",
+      "LastTriggerUSec": "Thu 2026-10-29 08:30:00 CST",
+      "ActiveState": "active",
+      "UnitFileState": "enabled"
+    },
+    "notificationScheduler": {
+      "verified": true,
+      "ActiveState": "active",
+      "UnitFileState": "enabled"
+    }
+  }
+}

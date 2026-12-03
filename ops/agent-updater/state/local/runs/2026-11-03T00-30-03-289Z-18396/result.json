@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "runId": "2026-11-03T00-30-03-289Z-18396",
+  "host": "local",
+  "machine": "DESKTOP-LiSYL",
+  "date": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "mode": "apply",
+  "startedAt": "2026-11-03T00:30:03.356Z",
+  "finishedAt": "2026-11-03T00:40:53.993Z",
+  "outcome": "needs-attention",
+  "components": [
+    {
+      "id": "codex",
+      "startedAt": "2026-11-03T00:30:06.461Z",
+      "status": "unchanged",
+      "before": "0.166.0",
+      "attempts": 1,
+      "exitCode": 0,
+      "timedOut": false,
+      "after": "0.166.0",
+      "finishedAt": "2026-11-03T00:30:27.725Z"
+    },
+    {
+      "id": "claude",
+      "startedAt": "2026-11-03T00:30:27.728Z",
+      "status": "failed",
+      "before": "2.1.316",
+      "attempts": 1,
+      "exitCode": 1,
+      "timedOut": false,
+      "after": "2.1.316",
+      "reason": "Update returned a nonzero exit code",
+      "outputTail": "Current version: 2.1.316\nChecking for updates to latest version...\nError: Failed to install native update\nTelemetrySafeError: Failed to fetch version from https://downloads.claude.ai/claude-code-releases/latest after 3 attempt(s): connect ECONNREFUSED 127.0.0.1:7897\nTry running \"claude doctor\" for diagnostics\n",
+      "finishedAt": "2026-11-03T00:30:35.202Z"
+    },
+    {
+      "id": "pi",
+      "startedAt": "2026-11-03T00:30:36.624Z",
+      "status": "failed",
+      "before": null,
+      "reason": "Installed version could not be verified",
+      "finishedAt": "2026-11-03T00:30:36.779Z"
+    },
+    {
+      "id": "omp",
+      "startedAt": "2026-11-03T00:30:37.789Z",
+      "status": "failed",
+      "before": "18.15.0",
+      "attempts": 1,
+      "exitCode": 1,
+      "timedOut": false,
+      "after": "18.15.0",
+      "reason": "Update returned a nonzero exit code",
+      "outputTail": "Current version: 18.15.0\nFailed to check for updates: TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url?\n",
+      "finishedAt": "2026-11-03T00:30:47.780Z"
+    },
+    {
+      "id": "pi-extensions",
+      "startedAt": "2026-11-03T00:30:48.999Z",
+      "status": "failed",
+      "before": null,
+      "reason": "Installed version could not be verified",
+      "finishedAt": "2026-11-03T00:30:49.132Z"
+    },
+    {
+      "id": "bili",
+      "startedAt": "2026-11-03T00:30:50.225Z",
+      "status": "failed",
+      "before": "0.1.212",
+      "attempts": 1,
+      "exitCode": 1,
+      "timedOut": true,
+      "after": "0.1.212",
+      "reason": "Update timed out",
+      "outputTail": "npm warn Unknown user config \"allow-scripts\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n",
+      "finishedAt": "2026-11-03T00:40:51.008Z"
+    }
+  ],
+  "notification": {
+    "status": "accepted",
+    "topic": "agent-update",
+    "roundId": "2026-11-03-1",
+    "unified": {
+      "schema": 2,
+      "roundId": "2026-11-03-1",
+      "date": "2026-11-03",
+      "startedAt": "2026-11-03T00:30:00.577Z",
+      "deadline": "2026-11-03T01:00:00.577Z",
+      "finishedAt": "2026-11-03T00:40:55.467Z",
+      "closed": true,
+      "outcome": "needs-attention",
+      "groups": {
+        "local": {
+          "status": "completed",
+          "runId": "2026-11-03T00-30-03-289Z-18396",
+          "outcome": "needs-attention",
+          "finishedAt": "2026-11-03T00:40:53.993Z"
+        },
+        "local-dsh": {
+          "status": "completed",
+          "runId": "2026-11-03T00-30-03-301Z-33836",
+          "outcome": "needs-attention",
+          "finishedAt": "2026-11-03T00:30:44.414Z"
+        },
+        "vpshk": {
+          "status": "completed",
+          "runId": "2026-11-03T00-30-00-477Z-3396047",
+          "outcome": "needs-attention",
+          "finishedAt": "2026-11-03T00:30:32.378Z"
+        }
+      },
+      "notices": [
+        {
+          "phase": "start",
+          "status": "sent",
+          "id": "OyzYpCmR8LJa",
+          "topic": "agent-update",
+          "sentAt": 1793665800
+        },
+        {
+          "phase": "exception",
+          "status": "sent",
+          "id": "lcBD3NnI45op",
+          "topic": "agent-update",
+          "sentAt": 1793665831
+        },
+        {
+          "phase": "end",
+          "status": "sent",
+          "id": "WK1e9cm5n3FR",
+          "topic": "agent-update",
+          "sentAt": 1793666455
+        }
+      ],
+      "issues": [
+        "本机工具 / claude：Update returned a nonzero exit code",
+        "本机工具 / pi：Installed version could not be verified",
+        "本机工具 / omp：Update returned a nonzero exit code",
+        "本机工具 / pi-extensions：Installed version could not be verified",
+        "本机工具 / bili：Update timed out",
+        "本机 DSH / dsh-plugins：needs-attention",
+        "本机 DSH / @kenz1117/dsh-ui-usage-billing：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @liustack/modsearch：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-agency-agents：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-automation：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-btw：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-code-review：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-im-connect：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-pua：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-simplify：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @michengai/dsh-skills-manager：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @openviking/dsh-memory-plugin：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @tt-a1i/archify-dsh：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / @wxg-prc-cpg/browser-skill-dsh-plugin：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / billion-context：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-better-reasoning-effort：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-better-sidebar：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-claude-style：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-connect-workbuddy：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-context：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-ops：dsh-m did not verify a stable exact npm version",
+        "本机 DSH / dsh-m：dsh-m did not verify a stable exact npm version",
+        "云服务器 / astrbot：Update returned a nonzero exit code",
+        "云服务器 / napcat：Update returned a nonzero exit code"
+      ]
+    }
+  }
+}
