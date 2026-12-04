@@ -1,6 +1,6 @@
-export const hosts=['local','vpshk'];
+export const hosts=['local','vpsjp'];
 const bad=new Set(['failed','unverified','deferred','partial','needs-attention']);
-const labels={local:'本机工具',vpshk:'云服务器'};
+const labels={local:'本机工具',vpsjp:'云服务器'};
 const phases={start:'开始',exception:'异常',end:'结束'};
 export const roundTimeoutMs=30*60000;
 function compactReport(r){return {host:r.host,runId:r.runId,date:r.date,mode:r.mode,startedAt:r.startedAt,finishedAt:r.finishedAt,
@@ -28,7 +28,7 @@ function groupText(g){
 }
 export function notificationPayload(s,phase){
   const local=groupText(s.groups.local);
-  const lines=[`状态：${phases[phase]}`,`本机：${local}`,`云服务器：${groupText(s.groups.vpshk)}`];
+  const lines=[`状态：${phases[phase]}`,`本机：${local}`,`云服务器：${groupText(s.groups.vpsjp)}`];
   if(phase!=='start'){
     const issues=problems(s);if(issues.length)lines.push('异常：'+issues.slice(0,5).join('\n'));else if(phase==='end')lines.push('结果：全部完成');
     if(issues.length>5)lines.push(`其余 ${issues.length-5} 项详见运行日志`);

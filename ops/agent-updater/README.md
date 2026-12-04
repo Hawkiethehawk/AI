@@ -5,7 +5,7 @@
 | 时间 | 执行位置 | 范围 |
 | --- | --- | --- |
 | 每天 08:30 | 本机计划任务 `Agent Tools Daily Update` | Codex CLI、OMP CLI、OMP 桌面端（`omp-desktop`）、独立 `bili`（npm `billion-context`）、`agy` CLI、`magpie`、AGY 插件（`agy-fast`、`agy-powertools`、全部已安装 Marketplace 插件）及配套工具（`android-cli`、`chrome-devtools-mcp`、`coderabbit-cli`） |
-| 每天 08:30 | vpshk 的 `agent-updater.timer` | Codex CLI、OMP、`agy` CLI（AstrBot 与 NapCat 已移出每日更新） |
+| 每天 08:30 | vpsjp 的 `agent-updater.timer` | Codex CLI、OMP、`agy` CLI（AstrBot 与 NapCat 已移出每日更新） |
 | 每天 09:00 | Codex 当前聊天 `AI工具每日升级检查`（ID：ai） | 只读核对升级结果、版本、任务和 ntfy 送达记录 |
 
 云端 Claude Code 不纳入任务和报告。本机任务使用当前用户的 Interactive 登录方式，需要用户已登录；错过时间后由 Windows 的 StartWhenAvailable 补跑。云端独立执行，不依赖本机或 Codex 打开。AstrBot 使用官方 GitHub release 版本对应的 `soulter/astrbot` Docker tag，NapCat 使用官方 GitHub `NapCat.Shell.zip`；不使用腾讯镜像。09:00 检查依赖 Codex 桌面自动化可运行。
@@ -77,9 +77,9 @@ ssh -o BatchMode=yes vpshk 'systemctl show agent-updater.timer -p LastTriggerUSe
 
 云端 `agent-updater-notify.timer` 每分钟核对一次。首个任务启动 30 分钟后仍缺少某组结果时，统一标明“未收到结果”，发送异常与结束汇总，不把缺失记录当作成功。稍后补跑会形成新的统一批次，并沿用当日已确认结束的其他组结果。通知失败保存在云端待发记录中，后续检查重试。
 
-云端专用账号 `agent_updater` 仅可写该频道；现有账号 hawkie 可读。发送凭据只保存在云端 `/home/ubuntu/.config/agent-updater/ntfy.token`，权限 0600。本机通过现有 SSH 上报状态，不保存 ntfy 凭据。统一批次和各状态发送回执位于云端 `/home/ubuntu/.local/state/agent-updater/notification-rounds`；本机接收上报回执不等同于 ntfy 已送达。
+云端专用账号 `agent_updater` 仅可写该频道；现有账号 hawkie 可读。发送凭据只保存在云端 `/home/hawkie/.config/agent-updater/ntfy.token`，权限 0600。本机通过现有 SSH（`vpsjp`）上报状态，不保存 ntfy 凭据。统一批次和各状态发送回执位于云端 `/home/hawkie/.local/state/agent-updater/notification-rounds`；本机接收上报回执不等同于 ntfy 已送达。
 
-本机日志位于本目录 `state/local`；云端位于 `/home/ubuntu/.local/state/agent-updater`。历史 DSH 日志保留在 `state/dsh`。`latest-apply.json` 是最近正式升级结果，`latest-check.json` 仅是检查模式。每次运行的 `runs/<runId>` 保存完整结果和日志，保留 30 天。
+本机日志位于本目录 `state/local`；云端位于 `/home/hawkie/.local/state/agent-updater`。历史 DSH 日志保留在 `state/dsh`。`latest-apply.json` 是最近正式升级结果，`latest-check.json` 仅是检查模式。每次运行的 `runs/<runId>` 保存完整结果和日志，保留 30 天。
 
 ## 手动操作
 
@@ -87,7 +87,7 @@ ssh -o BatchMode=yes vpshk 'systemctl show agent-updater.timer -p LastTriggerUSe
 
 ```powershell
 Start-ScheduledTask -TaskName 'Agent Tools Daily Update'
-ssh -o BatchMode=yes vpshk 'sudo -n systemctl start --no-block agent-updater.service'
+ssh -o BatchMode=yes vpsjp 'sudo -n systemctl start --no-block agent-updater.service'
 ```
 
 只读检查命令：

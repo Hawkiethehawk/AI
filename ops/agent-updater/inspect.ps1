@@ -18,11 +18,11 @@ try {
 } catch {
     $taskLocal | Add-Member NoteProperty scheduler @{ verified=$false; reason=$_.Exception.Message }
 }
-$taskRemoteRaw = & 'C:\Windows\System32\OpenSSH\ssh.exe' -o BatchMode=yes -o ConnectTimeout=15 vpshk '/usr/bin/node /home/ubuntu/.local/share/agent-updater/status.mjs --config /home/ubuntu/.local/share/agent-updater/config.cloud.json --timer'
+$taskRemoteRaw = & 'C:\Windows\System32\OpenSSH\ssh.exe' -o BatchMode=yes -o ConnectTimeout=15 vpsjp '/usr/bin/node /home/hawkie/.local/share/agent-updater/status.mjs --config /home/hawkie/.local/share/agent-updater/config.cloud.json --timer'
 if ($LASTEXITCODE -eq 0) {
     try { $taskRemote = ($taskRemoteRaw -join [Environment]::NewLine) | ConvertFrom-Json }
-    catch { $taskRemote = @{ host='vpshk'; verified=$false; reason='Remote response was not valid JSON' } }
+    catch { $taskRemote = @{ host='vpsjp'; verified=$false; reason='Remote response was not valid JSON' } }
 } else {
-    $taskRemote = @{ host='vpshk'; verified=$false; reason='SSH read-only inspection failed' }
+    $taskRemote = @{ host='vpsjp'; verified=$false; reason='SSH read-only inspection failed' }
 }
 @{ local=$taskLocal; cloud=$taskRemote } | ConvertTo-Json -Depth 12

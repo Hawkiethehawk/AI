@@ -4,9 +4,9 @@ After=network-online.target ntfy.service
 
 [Service]
 Type=oneshot
-User=ubuntu
-Group=ubuntu
-WorkingDirectory=/home/ubuntu/.local/share/agent-updater
-ExecStart=/usr/bin/node /home/ubuntu/.local/share/agent-updater/notify.mjs --flush
+User=hawkie
+Group=hawkie
+WorkingDirectory=/home/hawkie/.local/share/agent-updater
+ExecStart=/usr/bin/node /home/hawkie/.local/share/agent-updater/notify.mjs --flush
 TimeoutStartSec=120
 UMask=0077

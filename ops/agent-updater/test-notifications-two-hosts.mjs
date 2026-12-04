@@ -9,7 +9,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const moduleRoot = path.resolve(process.argv[2] || path.dirname(fileURLToPath(import.meta.url)));
 const state = await import(pathToFileURL(path.join(moduleRoot, 'notification-state.mjs')));
 const { collect } = await import(pathToFileURL(path.join(moduleRoot, 'notify.mjs')));
-assert.deepEqual(state.hosts, ['local', 'vpshk']);
+assert.deepEqual(state.hosts, ['local', 'vpsjp']);
 const tempParent = fs.realpathSync(os.tmpdir());
 const scratch = fs.mkdtempSync(path.join(tempParent, 'codex-two-host-notify-test-'));
 const t0 = Date.parse('2026-11-23T00:30:00Z');
@@ -24,17 +24,17 @@ try {
   const sender = async payload => { sent.push(payload); return { id: 'fixture-' + sent.length, topic: 'agent-update', time: 1 }; };
   const send = (phase, r, now = t0) => collect({ phase, report: r }, { root, sender, now });
   await send('start', report('local', false));
-  await send('start', report('vpshk', false));
+  await send('start', report('vpsjp', false));
   await send('finish', report('local', true));
   assert.equal(sent.length, 1);
-  const finished = await send('finish', report('vpshk', true), t0 + 60000);
+  const finished = await send('finish', report('vpsjp', true), t0 + 60000);
   assert.equal(finished.unified.closed, true);
   assert.equal(finished.unified.outcome, 'success');
   assert.equal(sent.length, 2);
   assert.ok(sent.every(x => !/dsh/i.test(x.message)));
   assert.match(sent[1].message, /\u672c\u673a\uff1a/);
   assert.match(sent[1].message, /\u4e91\u670d\u52a1\u5668\uff1a/);
-  assert.deepEqual(Object.keys(finished.unified.groups), ['local', 'vpshk']);
+  assert.deepEqual(Object.keys(finished.unified.groups), ['local', 'vpsjp']);
 
   const legacyRoot = path.join(scratch, 'legacy'); fs.mkdirSync(legacyRoot);
   const legacy = { schema: 2, roundId: date + '-1', date, generation: 1,
@@ -42,7 +42,7 @@ try {
     closed: false, outcome: 'running', groups: {
       local: { status: 'completed', report: report('local', true) },
       'local-dsh': { status: 'waiting' },
-      vpshk: { status: 'completed', report: report('vpshk', true) }
+      vpsjp: { status: 'completed', report: report('vpsjp', true) }
     }, notices: [{ phase: 'start', receipt: { id: 'previous', topic: 'agent-update', time: 1 } }] };
   fs.writeFileSync(path.join(legacyRoot, 'latest.json'), JSON.stringify(legacy));
   fs.writeFileSync(path.join(legacyRoot, 'round-' + legacy.roundId + '.json'), JSON.stringify(legacy));
@@ -52,11 +52,11 @@ try {
   assert.equal(replay.length, 1); assert.ok(!/dsh/i.test(replay[0].message));
   const saved = JSON.parse(fs.readFileSync(path.join(legacyRoot, 'latest.json'), 'utf8'));
   assert.equal(saved.groups['local-dsh'].status, 'waiting'); // preserve legacy evidence
-  assert.deepEqual(Object.keys(result.unified.groups), ['local', 'vpshk']);
+  assert.deepEqual(Object.keys(result.unified.groups), ['local', 'vpsjp']);
   if (Object.hasOwn(finished.unified, 'warnings')) {
     let s = state.advance(null, { phase: 'start', report: report('local', false) }, t0);
     s = state.advance(s, { phase: 'finish', report: report('local', true) }, t0 + 1000);
-    const cloud = report('vpshk', true); cloud.outcome = 'success-with-warnings';
+    const cloud = report('vpsjp', true); cloud.outcome = 'success-with-warnings';
     cloud.warnings = [{ reason: 'fixture-reminder' }];
     s = state.advance(s, { phase: 'finish', report: cloud }, t0 + 2000);
     assert.equal(s.outcome, 'success-with-warnings');

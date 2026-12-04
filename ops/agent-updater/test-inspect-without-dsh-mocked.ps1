@@ -7,7 +7,7 @@ function global:Invoke-FakeNode {
 }
 function global:Invoke-FakeSsh {
     $global:LASTEXITCODE = 0
-    '{"host":"vpshk"}'
+    '{"host":"vpsjp"}'
 }
 function global:Get-ScheduledTask {
     param([string]$TaskName)
@@ -30,5 +30,5 @@ $source = $source.Replace($nodeOriginal, '$taskNode = ''Invoke-FakeNode''').Repl
 $result = Invoke-Expression $source | ConvertFrom-Json
 if ($global:InspectedTasks.Count -ne 1 -or $global:InspectedTasks[0] -ne 'Agent Tools Daily Update') { throw 'Unexpected scheduled task lookup' }
 if ($result.local.scheduler.name -ne 'Agent Tools Daily Update' -or $result.local.scheduler.lastResult -ne 0 -or
-    $result.cloud.host -ne 'vpshk' -or $null -ne $result.local.dsh) { throw 'Inspection result mismatch' }
+    $result.cloud.host -ne 'vpsjp' -or $null -ne $result.local.dsh) { throw 'Inspection result mismatch' }
 Write-Output 'PASS inspection reports main task and cloud with all external operations mocked'

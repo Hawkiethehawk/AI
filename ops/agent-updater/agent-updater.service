@@ -5,12 +5,12 @@ After=network-online.target
 
 [Service]
 Type=oneshot
-User=ubuntu
-Group=ubuntu
-WorkingDirectory=/home/ubuntu/.local/share/agent-updater
-Environment=HOME=/home/ubuntu
-Environment=PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
-ExecStart=/usr/bin/node /home/ubuntu/.local/share/agent-updater/updater.mjs --config /home/ubuntu/.local/share/agent-updater/config.cloud.json
+User=hawkie
+Group=hawkie
+WorkingDirectory=/home/hawkie/.local/share/agent-updater
+Environment=HOME=/home/hawkie
+Environment=PATH=/home/hawkie/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/node /home/hawkie/.local/share/agent-updater/updater.mjs --config /home/hawkie/.local/share/agent-updater/config.cloud.json
 TimeoutStartSec=29min
 KillMode=control-group
 UMask=0077

@@ -3,7 +3,7 @@
   "stateDir": "E:/LLM-Sandbox/Codex/ops/agent-updater/state/dsh",
   "workDir": "E:/LLM-Sandbox/Codex/ops/agent-updater",
   "maxRunSeconds": 840,
-  "notification": {"mode":"ssh","target":"vpshk","remoteScript":"/home/ubuntu/.local/share/agent-updater/notify.mjs"},
+  "notification": {"mode":"ssh","target":"vpsjp","remoteScript":"/home/hawkie/.local/share/agent-updater/notify.mjs"},
   "env": {"CI": "true", "NO_COLOR": "1", "npm_config_registry": "https://registry.npmjs.org/", "DSHM_NPM_REGISTRY": "https://registry.npmjs.org/", "DSHM_REGISTRY_URL": "https://raw.githubusercontent.com/iasiv5/dsh-m/main/registry.json", "DSHM_MIRROR_SYNC": "0", "DSHM_COMMUNITY_CATALOG": "0", "HTTP_PROXY": "", "HTTPS_PROXY": "", "ALL_PROXY": ""},
   "components": [
     {

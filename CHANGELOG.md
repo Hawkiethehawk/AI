@@ -1,5 +1,19 @@
 # Changelog
 
+## 云服务器主力机迁往 vpsjp 与 agent-updater 切换 - 2026-12-04
+
+Maintenance tag: `patch-20261204-112100`
+
+### Changed
+
+- `AGENTS.md`：更新云服务器主机分工说明，明确日本大阪 `vpsjp`（`129.225.188.116:2333`，默认用户 `hawkie`）为主力机、香港 `vpshk`（TCP `12000` 主连 / `vpshk-direct` 备用）为留守备用机、上海 `vps` 保持不变。
+- `ops/agent-updater/config.local.json`、`config.dsh.json`、`config.cloud.json`、`inspect.ps1`、`notification-state.mjs`、`notify.mjs`、`agent-updater.service`、`agent-updater-notify.service`、`README.md`：将云端定时更新与统一通知目标由 `vpshk`（`ubuntu`）切换为 `vpsjp`（`hawkie`，`/home/hawkie/.local/share/agent-updater/`），移除香港本地代理 `127.0.0.1:7890` 依赖，并同步更新单测（`test-notifications.mjs`、`test-notifications-two-hosts.mjs`、`test-inspect-without-dsh-mocked.ps1`）。
+
+### Validation
+
+- `ops/agent-updater` 单元测试全绿：`test-notifications.mjs`、`test-notifications-two-hosts.mjs`、`test-notification-lock.mjs`（8/8）、`test-updater.mjs`、`test-inspect-without-dsh-mocked.ps1`、`test-register-local-mocked.ps1` 全部通过（注：旧 `test-daily-without-dsh.cjs` 仍保留历史组件断言列表，未作顺带改动）。
+- 本机实测运行 `inspect.ps1` 通过 SSH 免密只读连接 `vpsjp` 验证云端定时器与配置状态正常；暂存 diff 密钥扫描 0 命中。
+
 ## aiTak 906 Playwright 网页适配交付 - 2026-11-04
 
 Maintenance tag: `patch-20261104-085838`

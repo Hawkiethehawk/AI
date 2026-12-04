@@ -23,19 +23,19 @@ try{
   const normal=scenario('normal');
   await Promise.all(hosts.map(h=>normal.send('start',report(h))));
   assert.equal(normal.messages.length,1);assert.match(normal.messages[0].title,/开始$/);
-  await normal.send('finish',report('vpshk',{finished:true}));
+  await normal.send('finish',report('vpsjp',{finished:true}));
   assert.equal(normal.messages.length,1);
   const completed=await normal.send('finish',report('local',{finished:true}));
   assert.equal(completed.unified.outcome,'success');assert.equal(normal.messages.length,2);
   assert.match(normal.messages[1].message,/本机：完成/);assert.match(normal.messages[1].message,/云服务器：完成/);
-  await normal.send('finish',report('local',{finished:true}));await normal.send('start',report('vpshk'));await normal.flush();
+  await normal.send('finish',report('local',{finished:true}));await normal.send('start',report('vpsjp'));await normal.flush();
   assert.equal(normal.messages.length,2);
   console.log('PASS concurrent hosts share one start and one final summary; replay is silent');
 
   const abnormal=scenario('abnormal');
   for(const h of hosts)await abnormal.send('start',report(h));
   await abnormal.send('progress',report('local',{bad:true}));
-  await abnormal.send('progress',report('vpshk',{bad:true}));
+  await abnormal.send('progress',report('vpsjp',{bad:true}));
   assert.equal(abnormal.messages.length,2);
   for(const h of hosts)await abnormal.send('finish',report(h,{finished:true,bad:true}));
   assert.equal(abnormal.messages.length,3);
@@ -43,8 +43,8 @@ try{
   assert.match(abnormal.messages[2].message,/本机工具/);assert.match(abnormal.messages[2].message,/云服务器/);
   console.log('PASS multiple failures produce one exception; final summary contains both machines');
 
-  const missing=scenario('missing-local');await missing.send('start',report('vpshk'));
-  await missing.send('finish',report('vpshk',{finished:true}));
+  const missing=scenario('missing-local');await missing.send('start',report('vpsjp'));
+  await missing.send('finish',report('vpsjp',{finished:true}));
   await missing.flush(t0+roundTimeoutMs-1);assert.equal(missing.messages.length,1);
   await missing.flush(t0+roundTimeoutMs+1);assert.equal(missing.messages.length,3);
   assert.equal(missing.read().groups.local.status,'unreported');assert.equal(missing.read().outcome,'needs-attention');
@@ -56,7 +56,7 @@ try{
   console.log('PASS an offline machine times out explicitly and late recovery remains unified');
 
   const recovery=scenario('delivery-recovery');let attempts=0;
-  await collect({phase:'start',report:report('vpshk')},{root:recovery.root,now:t0,sender:async()=>{attempts++;throw Error('fixture offline');}});
+  await collect({phase:'start',report:report('vpsjp')},{root:recovery.root,now:t0,sender:async()=>{attempts++;throw Error('fixture offline');}});
   assert.equal(recovery.read().notices[0].receipt,undefined);
   assert.match(recovery.read().notices[0].lastError,/offline/);
   await recovery.flush();await recovery.flush();assert.equal(attempts,1);assert.equal(recovery.messages.length,1);

@@ -3,7 +3,7 @@
   "stateDir": "E:/LLM-Sandbox/Codex/ops/agent-updater/state/local",
   "workDir": "E:/LLM-Sandbox/Codex/ops/agent-updater",
   "maxRunSeconds": 1680,
-  "notification": {"mode":"ssh","target":"vpshk","remoteScript":"/home/ubuntu/.local/share/agent-updater/notify.mjs"},
+  "notification": {"mode":"ssh","target":"vpsjp","remoteScript":"/home/hawkie/.local/share/agent-updater/notify.mjs"},
   "env": {
     "CI": "true",
     "NO_COLOR": "1",

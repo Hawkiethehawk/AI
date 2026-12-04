@@ -4,10 +4,10 @@ import { spawn } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 import { randomBytes } from 'node:crypto';
 import { advance,summary } from './notification-state.mjs';
-const stateRoot='/home/ubuntu/.local/state/agent-updater/notification-rounds';
+const stateRoot='/home/hawkie/.local/state/agent-updater/notification-rounds';
 function atomic(file,data){const temp=file+'.'+process.pid+'.tmp';fs.writeFileSync(temp,JSON.stringify(data,null,2)+'\n',{mode:0o600});fs.renameSync(temp,file);}
 async function publish(payload){
-  const token=fs.readFileSync('/home/ubuntu/.config/agent-updater/ntfy.token','utf8').trim();
+  const token=fs.readFileSync('/home/hawkie/.config/agent-updater/ntfy.token','utf8').trim();
   const response=await fetch('http://127.0.0.1:2586/',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},
     body:JSON.stringify(payload),signal:AbortSignal.timeout(12000)});
   if(!response.ok)throw new Error('ntfy HTTP '+response.status);
