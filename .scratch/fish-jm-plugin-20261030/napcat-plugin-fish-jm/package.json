@@ -1,8 +1,0 @@
-{
-  "name": "napcat-plugin-fish-jm",
-  "version": "1.0.0",
-  "description": "NapCat bridge for the fish reverse image search and jm comic downloader commands",
-  "type": "module",
-  "main": "index.mjs",
-  "license": "MIT"
-}

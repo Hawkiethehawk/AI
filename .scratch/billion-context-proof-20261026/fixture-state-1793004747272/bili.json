@@ -1,1 +1,0 @@
-{"port":60457,"host":"127.0.0.1","sessionHeader":"x-astrbot-conversation-id","autoUpdate":false,"advisoryCheck":false,"releaseNotesCheck":false,"logFile":"off","modelContextLimit":131072,"providers":{"http://127.0.0.1:60456/v1":{"models":{"test-chat":{"context":131072,"output":8192}}}},"compress":{"injectTool":true,"injectNudge":true,"visibilityMarkers":false}}

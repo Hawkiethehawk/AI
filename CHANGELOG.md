@@ -1,5 +1,19 @@
 # Changelog
 
+## 工作区临时文件与运行记录清理 - 2026-12-15
+
+Maintenance tag: `patch-20261215-104533`
+
+### Changed
+
+- 清理 `.scratch/` 下 472 个历史临时文件和本机测试缓存，移除 7 个嵌套仓库引用，保留独立仓库本身。
+- 停止跟踪 `ops/agent-updater/state/` 的 260 个条目。按 30 天保留期清除本机 32 次过期运行记录，保留近期记录、最新状态和手动备份。
+- 在 `.gitignore` 中排除上述目录及 pytest 缓存。
+
+### Validation
+
+- `node ops/agent-updater/test-updater.mjs` 的 8 项测试通过。核对清理前后的文件摘要，保留的 168 个状态文件和 10 个已有改动文件内容一致。
+
 ## 云服务器主力机迁往 vpsjp 与 agent-updater 切换 - 2026-12-04
 
 Maintenance tag: `patch-20261204-112100`

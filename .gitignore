@@ -4,6 +4,15 @@
 .bashshim-test/
 .private/
 
+# Workspace experiments, independent checkouts and updater run history.
+/.scratch/
+/.audit_group_chat_plus/
+/.audit_livingmemory/
+/.audit_self_learning/
+/admob-batch-creator/
+/ops/agent-updater/state/
+.pytest_cache/
+
 # Git provider tokens, never commit.
 .github_token
 .gitee_token

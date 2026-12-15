@@ -1,1 +1,0 @@
-{"host":"127.0.0.1","port":51861,"autoUpdate":false,"advisoryCheck":false,"releaseNotesCheck":false,"mitm":{"enabled":false},"providers":{"http://127.0.0.1:51860":{"models":{"local-probe":{"context":32768,"output":2048}}}}}
